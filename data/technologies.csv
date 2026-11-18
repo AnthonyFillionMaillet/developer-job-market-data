@@ -1,0 +1,21 @@
+date,technology,technology_name,open_jobs,companies,countries,new_jobs_7d,remote_pct,with_salary_pct,freelance_pct,salary_median_eur,day_rate_median_eur,url
+2026-11-25,devops,DevOps,4796,1876,68,815,54,24,8,124000,475,https://sharpskill.dev/en/jobs/devops
+2026-11-25,data-science,Data Science & ML,3864,1323,68,625,46,22,5,157000,655,https://sharpskill.dev/en/jobs/data-science
+2026-11-25,data-engineering,Data Engineering,2238,1048,56,418,49,27,10,120000,475,https://sharpskill.dev/en/jobs/data-engineering
+2026-11-25,data-analytics,Data Analytics,1834,1006,63,366,61,30,9,105000,475,https://sharpskill.dev/en/jobs/data-analytics
+2026-11-25,dotnet,.NET,859,482,45,177,56,25,15,89000,510,https://sharpskill.dev/en/jobs/dotnet
+2026-11-25,spring-boot,Spring Boot,817,398,52,137,50,19,11,93000,445,https://sharpskill.dev/en/jobs/spring-boot
+2026-11-25,react-next,React / Next.js,519,327,41,88,65,18,10,96000,455,https://sharpskill.dev/en/jobs/react-next
+2026-11-25,django,Django,400,252,30,55,55,16,10,88000,425,https://sharpskill.dev/en/jobs/django
+2026-11-25,node-nestjs,Node.js / NestJS,328,217,34,53,65,16,14,68000,450,https://sharpskill.dev/en/jobs/node-nestjs
+2026-11-25,android,Android,325,158,38,47,53,23,9,111000,455,https://sharpskill.dev/en/jobs/android
+2026-11-25,ios,iOS,314,117,34,59,37,15,5,109000,470,https://sharpskill.dev/en/jobs/ios
+2026-11-25,go,Go,214,133,28,34,61,11,7,109000,,https://sharpskill.dev/en/jobs/go
+2026-11-25,angular,Angular,192,111,24,32,28,39,28,84000,435,https://sharpskill.dev/en/jobs/angular
+2026-11-25,react-native,React Native,110,77,25,19,72,15,9,85000,,https://sharpskill.dev/en/jobs/react-native
+2026-11-25,ruby-on-rails,Ruby on Rails,110,71,22,18,74,26,3,149000,,https://sharpskill.dev/en/jobs/ruby-on-rails
+2026-11-25,laravel,Laravel,92,58,20,22,68,13,13,54000,,https://sharpskill.dev/en/jobs/laravel
+2026-11-25,vue-nuxt,Vue.js / Nuxt.js,92,68,25,18,49,32,21,78000,,https://sharpskill.dev/en/jobs/vue-nuxt
+2026-11-25,rust,Rust,88,52,17,4,56,17,3,126000,,https://sharpskill.dev/en/jobs/rust
+2026-11-25,symfony,Symfony,66,45,12,15,39,30,12,57000,,https://sharpskill.dev/en/jobs/symfony
+2026-11-25,flutter,Flutter,47,31,12,7,66,13,2,,,https://sharpskill.dev/en/jobs/flutter
