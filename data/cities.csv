@@ -1,620 +1,607 @@
 date,technology,technology_name,country_code,country,city,open_jobs
-2026-11-25,devops,DevOps,GB,United Kingdom,London,188
-2026-11-25,devops,DevOps,FR,France,Paris,173
-2026-11-25,devops,DevOps,DE,Germany,Berlin,85
-2026-11-25,devops,DevOps,US,United States,Santa Clara,65
-2026-11-25,devops,DevOps,IN,India,Bangalore,57
-2026-11-25,devops,DevOps,UA,Ukraine,Київ,53
-2026-11-25,devops,DevOps,NL,Netherlands,Amsterdam,39
-2026-11-25,devops,DevOps,US,United States,Austin,37
-2026-11-25,devops,DevOps,DE,Germany,Munich,36
-2026-11-25,devops,DevOps,US,United States,San Francisco,34
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,London,295
-2026-11-25,data-science,Data Science & ML,FR,France,Paris,149
-2026-11-25,data-science,Data Science & ML,US,United States,Santa Clara,99
-2026-11-25,data-science,Data Science & ML,DE,Germany,Berlin,82
-2026-11-25,data-science,Data Science & ML,DE,Germany,Munich,69
-2026-11-25,data-science,Data Science & ML,US,United States,San Francisco,64
-2026-11-25,data-science,Data Science & ML,US,United States,Sunnyvale,62
-2026-11-25,data-science,Data Science & ML,NL,Netherlands,Amsterdam,59
-2026-11-25,data-science,Data Science & ML,CH,Switzerland,Zurich,53
-2026-11-25,data-science,Data Science & ML,US,United States,Seattle,46
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,London,123
-2026-11-25,data-engineering,Data Engineering,FR,France,Paris,90
-2026-11-25,data-engineering,Data Engineering,US,United States,Seattle,34
-2026-11-25,data-engineering,Data Engineering,IN,India,Bangalore,30
-2026-11-25,data-engineering,Data Engineering,NL,Netherlands,Amsterdam,28
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Berlin,27
-2026-11-25,data-engineering,Data Engineering,US,United States,San Francisco,26
-2026-11-25,data-engineering,Data Engineering,FR,France,Toulouse,26
-2026-11-25,data-engineering,Data Engineering,FR,France,Lyon,25
-2026-11-25,data-engineering,Data Engineering,UA,Ukraine,Київ,24
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,London,85
-2026-11-25,data-analytics,Data Analytics,FR,France,Paris,71
-2026-11-25,data-analytics,Data Analytics,UA,Ukraine,Київ,34
-2026-11-25,data-analytics,Data Analytics,DE,Germany,Berlin,21
-2026-11-25,data-analytics,Data Analytics,IN,India,Bangalore,17
-2026-11-25,data-analytics,Data Analytics,ES,Spain,Barcelona,16
-2026-11-25,data-analytics,Data Analytics,NL,Netherlands,Amsterdam,16
-2026-11-25,data-analytics,Data Analytics,DE,Germany,Hamburg,10
-2026-11-25,data-analytics,Data Analytics,US,United States,Santa Clara,10
-2026-11-25,data-analytics,Data Analytics,IN,India,Hyderabad,8
-2026-11-25,dotnet,.NET,FR,France,Paris,58
-2026-11-25,dotnet,.NET,UA,Ukraine,Київ,27
-2026-11-25,dotnet,.NET,DE,Germany,Berlin,10
-2026-11-25,dotnet,.NET,GB,United Kingdom,London,9
-2026-11-25,dotnet,.NET,UA,Ukraine,Львів,8
-2026-11-25,dotnet,.NET,FR,France,Rennes,7
-2026-11-25,dotnet,.NET,CH,Switzerland,Zurich,5
-2026-11-25,dotnet,.NET,FR,France,Châtillon,5
-2026-11-25,dotnet,.NET,FR,France,Montpellier,5
-2026-11-25,dotnet,.NET,BE,Belgium,Brussels,4
-2026-11-25,spring-boot,Spring Boot,FR,France,Paris,30
-2026-11-25,spring-boot,Spring Boot,GB,United Kingdom,London,30
-2026-11-25,spring-boot,Spring Boot,DE,Germany,Berlin,17
-2026-11-25,spring-boot,Spring Boot,UA,Ukraine,Київ,17
-2026-11-25,spring-boot,Spring Boot,FR,France,Nantes,13
-2026-11-25,spring-boot,Spring Boot,US,United States,Austin,12
-2026-11-25,spring-boot,Spring Boot,FR,France,Montpellier,11
-2026-11-25,spring-boot,Spring Boot,NL,Netherlands,Amsterdam,10
-2026-11-25,spring-boot,Spring Boot,IN,India,Bangalore,9
-2026-11-25,spring-boot,Spring Boot,FR,France,Lille,8
-2026-11-25,react-next,React / Next.js,FR,France,Paris,14
-2026-11-25,react-next,React / Next.js,GB,United Kingdom,London,11
-2026-11-25,react-next,React / Next.js,UA,Ukraine,Київ,10
-2026-11-25,react-next,React / Next.js,DE,Germany,Berlin,8
-2026-11-25,react-next,React / Next.js,FR,France,Nantes,5
-2026-11-25,react-next,React / Next.js,FR,France,Lille,5
-2026-11-25,react-next,React / Next.js,IN,India,Bangalore,4
-2026-11-25,react-next,React / Next.js,DE,Germany,Munich,4
-2026-11-25,react-next,React / Next.js,UA,Ukraine,Львів,3
-2026-11-25,react-next,React / Next.js,CA,Canada,Montreal,3
-2026-11-25,django,Django,UA,Ukraine,Київ,25
-2026-11-25,django,Django,GB,United Kingdom,London,15
-2026-11-25,django,Django,FR,France,Paris,15
-2026-11-25,django,Django,DE,Germany,Berlin,9
-2026-11-25,django,Django,UA,Ukraine,Львів,8
-2026-11-25,django,Django,FR,France,Rennes,5
-2026-11-25,django,Django,NL,Netherlands,Amsterdam,4
-2026-11-25,django,Django,FR,France,Boulogne-Billancourt,4
-2026-11-25,django,Django,FR,France,Montpellier,3
-2026-11-25,django,Django,FR,France,Nantes,3
-2026-11-25,node-nestjs,Node.js / NestJS,UA,Ukraine,Київ,15
-2026-11-25,node-nestjs,Node.js / NestJS,FR,France,Paris,12
-2026-11-25,node-nestjs,Node.js / NestJS,DE,Germany,Berlin,8
-2026-11-25,node-nestjs,Node.js / NestJS,UA,Ukraine,Львів,6
-2026-11-25,node-nestjs,Node.js / NestJS,GB,United Kingdom,London,4
-2026-11-25,node-nestjs,Node.js / NestJS,FR,France,Lille,3
-2026-11-25,node-nestjs,Node.js / NestJS,IN,India,Bangalore,3
-2026-11-25,node-nestjs,Node.js / NestJS,IE,Ireland,Dublin,3
-2026-11-25,node-nestjs,Node.js / NestJS,NL,Netherlands,Amsterdam,3
-2026-11-25,node-nestjs,Node.js / NestJS,DE,Germany,Munich,2
-2026-11-25,android,Android,GB,United Kingdom,London,16
-2026-11-25,android,Android,FR,France,Paris,9
-2026-11-25,android,Android,DE,Germany,Berlin,8
-2026-11-25,android,Android,CH,Switzerland,Zurich,7
-2026-11-25,android,Android,US,United States,San Francisco,7
-2026-11-25,android,Android,IN,India,Bangalore,6
-2026-11-25,android,Android,FR,France,Châtillon,4
-2026-11-25,android,Android,UA,Ukraine,Київ,4
-2026-11-25,android,Android,IN,India,Hyderabad,4
-2026-11-25,android,Android,NL,Netherlands,Amsterdam,3
-2026-11-25,ios,iOS,US,United States,Sunnyvale,15
-2026-11-25,ios,iOS,GB,United Kingdom,London,15
-2026-11-25,ios,iOS,FR,France,Paris,15
-2026-11-25,ios,iOS,US,United States,San Francisco,6
-2026-11-25,ios,iOS,DE,Germany,Berlin,4
-2026-11-25,ios,iOS,NL,Netherlands,Amsterdam,3
-2026-11-25,ios,iOS,IN,India,Bangalore,3
-2026-11-25,ios,iOS,BE,Belgium,Brussels,3
-2026-11-25,ios,iOS,FR,France,Nantes,3
-2026-11-25,ios,iOS,US,United States,New York,3
-2026-11-25,go,Go,FR,France,Paris,17
-2026-11-25,go,Go,IN,India,Bangalore,9
-2026-11-25,go,Go,DE,Germany,Berlin,8
-2026-11-25,go,Go,UA,Ukraine,Київ,4
-2026-11-25,go,Go,DE,Germany,Hamburg,4
-2026-11-25,go,Go,GB,United Kingdom,London,4
-2026-11-25,go,Go,NL,Netherlands,Rotterdam,2
-2026-11-25,go,Go,DE,Germany,Munich,2
-2026-11-25,angular,Angular,FR,France,Paris,32
-2026-11-25,angular,Angular,FR,France,Toulouse,11
-2026-11-25,angular,Angular,FR,France,Lille,10
-2026-11-25,angular,Angular,FR,France,Montpellier,6
-2026-11-25,angular,Angular,FR,France,Boulogne-Billancourt,6
-2026-11-25,angular,Angular,CH,Switzerland,Zurich,3
-2026-11-25,angular,Angular,DE,Germany,Berlin,3
-2026-11-25,angular,Angular,CH,Switzerland,Bern,3
-2026-11-25,angular,Angular,FR,France,Nanterre,2
-2026-11-25,angular,Angular,FR,France,Bordeaux,2
-2026-11-25,react-native,React Native,DE,Germany,Berlin,4
-2026-11-25,react-native,React Native,FR,France,Paris,3
-2026-11-25,react-native,React Native,GB,United Kingdom,London,2
-2026-11-25,ruby-on-rails,Ruby on Rails,GB,United Kingdom,London,8
-2026-11-25,ruby-on-rails,Ruby on Rails,DE,Germany,Berlin,5
-2026-11-25,ruby-on-rails,Ruby on Rails,UA,Ukraine,Київ,3
-2026-11-25,laravel,Laravel,DE,Germany,Berlin,3
-2026-11-25,laravel,Laravel,FR,France,Paris,3
-2026-11-25,laravel,Laravel,UA,Ukraine,Київ,2
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lyon,5
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lille,3
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Metz,3
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Nantes,3
-2026-11-25,rust,Rust,DE,Germany,Berlin,5
-2026-11-25,rust,Rust,GB,United Kingdom,London,3
-2026-11-25,rust,Rust,UA,Ukraine,Київ,3
-2026-11-25,rust,Rust,DE,Germany,Munich,2
-2026-11-25,symfony,Symfony,FR,France,Paris,6
-2026-11-25,symfony,Symfony,DE,Germany,Berlin,4
-2026-11-25,symfony,Symfony,UA,Ukraine,Київ,4
-2026-11-25,symfony,Symfony,FR,France,Nantes,2
-2026-11-25,flutter,Flutter,UA,Ukraine,Київ,2
-2026-11-25,devops,DevOps,JP,Japan,Tokyo,11
-2026-11-25,devops,DevOps,BE,Belgium,Brussels,3
-2026-11-25,spring-boot,Spring Boot,FR,France,Paris,30
-2026-11-25,spring-boot,Spring Boot,FR,France,Nantes,13
-2026-11-25,spring-boot,Spring Boot,FR,France,Montpellier,11
-2026-11-25,spring-boot,Spring Boot,FR,France,Lille,8
-2026-11-25,spring-boot,Spring Boot,FR,France,Lyon,7
-2026-11-25,spring-boot,Spring Boot,FR,France,Niort,5
-2026-11-25,spring-boot,Spring Boot,FR,France,Grenoble,4
-2026-11-25,spring-boot,Spring Boot,FR,France,La Défense,4
-2026-11-25,spring-boot,Spring Boot,IN,India,Bangalore,16
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,London,88
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,Belfast,4
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,Bristol,4
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,Manchester,4
-2026-11-25,data-analytics,Data Analytics,GB,United Kingdom,Leeds,2
-2026-11-25,django,Django,DE,Germany,Berlin,9
-2026-11-25,django,Django,DE,Germany,Munich,4
-2026-11-25,data-science,Data Science & ML,IL,Israel,Tel Aviv,4
-2026-11-25,data-science,Data Science & ML,IL,Israel,Tel Aviv-Yafo,4
-2026-11-25,data-science,Data Science & ML,AR,Argentina,Buenos Aires,4
-2026-11-25,react-next,React / Next.js,CA,Canada,Montreal,3
-2026-11-25,data-science,Data Science & ML,AU,Australia,Sydney,10
-2026-11-25,devops,DevOps,IE,Ireland,Dublin,12
-2026-11-25,angular,Angular,FR,France,Paris,32
-2026-11-25,angular,Angular,FR,France,Toulouse,11
-2026-11-25,angular,Angular,FR,France,Lille,10
-2026-11-25,angular,Angular,FR,France,Boulogne-Billancourt,6
-2026-11-25,angular,Angular,FR,France,Montpellier,6
-2026-11-25,angular,Angular,FR,France,Valbonne,2
-2026-11-25,angular,Angular,FR,France,Bordeaux,2
-2026-11-25,angular,Angular,FR,France,Nanterre,2
-2026-11-25,dotnet,.NET,IN,India,Bangalore,3
-2026-11-25,data-engineering,Data Engineering,BE,Belgium,Brussels,2
-2026-11-25,laravel,Laravel,UA,Ukraine,Київ,2
-2026-11-25,django,Django,FR,France,Paris,15
-2026-11-25,django,Django,FR,France,Rennes,5
-2026-11-25,django,Django,FR,France,Boulogne-Billancourt,4
-2026-11-25,django,Django,FR,France,Nantes,3
-2026-11-25,django,Django,FR,France,Montpellier,3
-2026-11-25,django,Django,FR,France,Toulouse,3
-2026-11-25,django,Django,FR,France,Lille,2
-2026-11-25,spring-boot,Spring Boot,US,United States,Austin,12
-2026-11-25,spring-boot,Spring Boot,US,United States,Nashville,3
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,London,299
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Cambridge,15
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Cardiff,9
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Bristol,9
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Oxford,6
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Manchester,6
-2026-11-25,data-science,Data Science & ML,GB,United Kingdom,Reading,2
-2026-11-25,data-science,Data Science & ML,CN,China,Shanghai,6
-2026-11-25,data-science,Data Science & ML,CN,China,Shenzhen,2
-2026-11-25,data-engineering,Data Engineering,UA,Ukraine,Київ,24
-2026-11-25,data-engineering,Data Engineering,UA,Ukraine,Львів,6
-2026-11-25,dotnet,.NET,FR,France,Paris,58
-2026-11-25,dotnet,.NET,FR,France,Rennes,7
-2026-11-25,dotnet,.NET,FR,France,Châtillon,5
-2026-11-25,dotnet,.NET,FR,France,Montpellier,5
-2026-11-25,dotnet,.NET,FR,France,Strasbourg,4
-2026-11-25,dotnet,.NET,FR,France,La Défense,4
-2026-11-25,dotnet,.NET,FR,France,Toulouse,4
-2026-11-25,dotnet,.NET,FR,France,Lille,3
-2026-11-25,go,Go,GB,United Kingdom,London,4
-2026-11-25,react-next,React / Next.js,DE,Germany,Berlin,8
-2026-11-25,react-next,React / Next.js,DE,Germany,Munich,4
-2026-11-25,data-analytics,Data Analytics,ES,Spain,Barcelona,16
-2026-11-25,react-next,React / Next.js,IN,India,Bangalore,6
-2026-11-25,data-analytics,Data Analytics,BR,Brazil,São Paulo,3
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Berlin,27
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Munich,21
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Hamburg,6
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Cologne,6
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Frankfurt am Main,5
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Dresden,3
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Stuttgart,2
-2026-11-25,data-engineering,Data Engineering,DE,Germany,Hanover,2
-2026-11-25,react-next,React / Next.js,UA,Ukraine,Київ,10
-2026-11-25,react-next,React / Next.js,UA,Ukraine,Львів,3
-2026-11-25,ios,iOS,FR,France,Paris,15
-2026-11-25,ios,iOS,FR,France,Nantes,3
-2026-11-25,devops,DevOps,DE,Germany,Berlin,85
-2026-11-25,devops,DevOps,DE,Germany,Munich,40
-2026-11-25,devops,DevOps,DE,Germany,Frankfurt am Main,8
-2026-11-25,devops,DevOps,DE,Germany,Hamburg,8
-2026-11-25,devops,DevOps,DE,Germany,Leipzig,5
-2026-11-25,devops,DevOps,DE,Germany,Niedersachsen,4
-2026-11-25,devops,DevOps,DE,Germany,Cologne,4
-2026-11-25,data-analytics,Data Analytics,AR,Argentina,Buenos Aires,5
-2026-11-25,data-engineering,Data Engineering,FR,France,Paris,90
-2026-11-25,data-engineering,Data Engineering,FR,France,Toulouse,26
-2026-11-25,data-engineering,Data Engineering,FR,France,Lyon,25
-2026-11-25,data-engineering,Data Engineering,FR,France,Lille,21
-2026-11-25,data-engineering,Data Engineering,FR,France,Nantes,15
-2026-11-25,data-engineering,Data Engineering,FR,France,Niort,8
-2026-11-25,data-engineering,Data Engineering,FR,France,Vélizy-Villacoublay,8
-2026-11-25,data-engineering,Data Engineering,FR,France,Bordeaux,7
-2026-11-25,data-science,Data Science & ML,FR,France,Paris,149
-2026-11-25,data-science,Data Science & ML,FR,France,Toulouse,18
-2026-11-25,data-science,Data Science & ML,FR,France,Bordeaux,11
-2026-11-25,data-science,Data Science & ML,FR,France,Lille,10
-2026-11-25,data-science,Data Science & ML,FR,France,Lyon,6
-2026-11-25,data-science,Data Science & ML,FR,France,Hauts-De-Seine,6
-2026-11-25,data-science,Data Science & ML,FR,France,Levallois-Perret,6
-2026-11-25,data-science,Data Science & ML,FR,France,Boulogne-Billancourt,5
-2026-11-25,spring-boot,Spring Boot,GB,United Kingdom,London,30
-2026-11-25,dotnet,.NET,NL,Netherlands,Amsterdam,4
-2026-11-25,dotnet,.NET,NL,Netherlands,Utrecht,3
-2026-11-25,dotnet,.NET,NL,Netherlands,Zwolle,2
-2026-11-25,data-analytics,Data Analytics,FR,France,Paris,71
-2026-11-25,data-analytics,Data Analytics,FR,France,Lyon,7
-2026-11-25,data-analytics,Data Analytics,FR,France,Lille,7
-2026-11-25,data-analytics,Data Analytics,FR,France,Massy,6
-2026-11-25,data-analytics,Data Analytics,FR,France,Vélizy-Villacoublay,5
-2026-11-25,data-analytics,Data Analytics,FR,France,Marseille,4
-2026-11-25,data-analytics,Data Analytics,FR,France,Toulouse,4
-2026-11-25,data-analytics,Data Analytics,FR,France,Aix-en-Provence,3
-2026-11-25,devops,DevOps,SE,Sweden,Stockholm,3
-2026-11-25,ruby-on-rails,Ruby on Rails,GB,United Kingdom,London,8
-2026-11-25,data-science,Data Science & ML,DE,Germany,Berlin,82
-2026-11-25,data-science,Data Science & ML,DE,Germany,Munich,77
-2026-11-25,data-science,Data Science & ML,DE,Germany,Hamburg,13
-2026-11-25,data-science,Data Science & ML,DE,Germany,Cologne,7
-2026-11-25,data-science,Data Science & ML,DE,Germany,Heidelberg,6
-2026-11-25,data-science,Data Science & ML,DE,Germany,Aachen,4
-2026-11-25,data-science,Data Science & ML,DE,Germany,Frankfurt am Main,4
-2026-11-25,devops,DevOps,CA,Canada,Toronto,20
-2026-11-25,devops,DevOps,CA,Canada,Vancouver,6
-2026-11-25,devops,DevOps,CA,Canada,San Francisco,2
-2026-11-25,data-science,Data Science & ML,SE,Sweden,Stockholm,6
-2026-11-25,react-next,React / Next.js,GB,United Kingdom,London,11
-2026-11-25,data-engineering,Data Engineering,MX,Mexico,Mexico City,3
-2026-11-25,ios,iOS,US,United States,Sunnyvale,15
-2026-11-25,ios,iOS,US,United States,San Francisco,6
-2026-11-25,ios,iOS,US,United States,New York,3
-2026-11-25,devops,DevOps,PT,Portugal,Porto,3
-2026-11-25,data-engineering,Data Engineering,BR,Brazil,São Paulo,5
-2026-11-25,devops,DevOps,AU,Australia,Sydney,18
-2026-11-25,android,Android,IN,India,Bangalore,9
-2026-11-25,android,Android,IN,India,Hyderabad,4
-2026-11-25,rust,Rust,DE,Germany,Berlin,5
-2026-11-25,rust,Rust,DE,Germany,Munich,2
-2026-11-25,node-nestjs,Node.js / NestJS,GB,United Kingdom,London,4
-2026-11-25,android,Android,FR,France,Paris,9
-2026-11-25,android,Android,FR,France,Châtillon,4
-2026-11-25,android,Android,FR,France,Montpellier,2
-2026-11-25,ios,iOS,IN,India,Bangalore,3
-2026-11-25,ios,iOS,GB,United Kingdom,London,15
-2026-11-25,data-science,Data Science & ML,PL,Poland,Warsaw,6
-2026-11-25,data-science,Data Science & ML,CA,Canada,San Francisco,15
-2026-11-25,data-science,Data Science & ML,CA,Canada,Vancouver,12
-2026-11-25,data-science,Data Science & ML,CA,Canada,Toronto,6
-2026-11-25,data-science,Data Science & ML,CA,Canada,Montréal,2
-2026-11-25,devops,DevOps,US,United States,Santa Clara,65
-2026-11-25,devops,DevOps,US,United States,Austin,37
-2026-11-25,devops,DevOps,US,United States,San Francisco,34
-2026-11-25,devops,DevOps,US,United States,Seattle,29
-2026-11-25,devops,DevOps,US,United States,Nashville,20
-2026-11-25,devops,DevOps,US,United States,San Diego,16
-2026-11-25,devops,DevOps,US,United States,Sunnyvale,14
-2026-11-25,devops,DevOps,US,United States,San Jose,12
-2026-11-25,dotnet,.NET,UA,Ukraine,Київ,27
-2026-11-25,dotnet,.NET,UA,Ukraine,Львів,8
-2026-11-25,dotnet,.NET,UA,Ukraine,Харків,2
-2026-11-25,data-engineering,Data Engineering,US,United States,Seattle,34
-2026-11-25,data-engineering,Data Engineering,US,United States,San Francisco,26
-2026-11-25,data-engineering,Data Engineering,US,United States,Santa Clara,16
-2026-11-25,data-engineering,Data Engineering,US,United States,Bellevue,13
-2026-11-25,data-engineering,Data Engineering,US,United States,New York,11
-2026-11-25,data-engineering,Data Engineering,US,United States,Austin,9
-2026-11-25,data-engineering,Data Engineering,US,United States,Mountain View,5
-2026-11-25,data-engineering,Data Engineering,US,United States,San Jose,5
-2026-11-25,data-science,Data Science & ML,IE,Ireland,Dublin,8
-2026-11-25,django,Django,IN,India,Hyderabad,2
-2026-11-25,android,Android,US,United States,San Francisco,7
-2026-11-25,spring-boot,Spring Boot,DE,Germany,Berlin,17
-2026-11-25,spring-boot,Spring Boot,DE,Germany,Munich,7
-2026-11-25,spring-boot,Spring Boot,DE,Germany,Karlsruhe,3
-2026-11-25,spring-boot,Spring Boot,DE,Germany,Hamburg,2
-2026-11-25,data-science,Data Science & ML,BR,Brazil,São Paulo,10
-2026-11-25,data-science,Data Science & ML,BR,Brazil,Belo Horizonte,3
-2026-11-25,go,Go,FR,France,Paris,17
-2026-11-25,android,Android,DE,Germany,Berlin,8
-2026-11-25,android,Android,DE,Germany,Hamburg,3
-2026-11-25,android,Android,ES,Spain,Barcelona,2
-2026-11-25,data-analytics,Data Analytics,DE,Germany,Berlin,21
-2026-11-25,data-analytics,Data Analytics,DE,Germany,Hamburg,10
-2026-11-25,data-analytics,Data Analytics,DE,Germany,Munich,10
-2026-11-25,data-science,Data Science & ML,ES,Spain,Madrid,2
-2026-11-25,data-engineering,Data Engineering,NL,Netherlands,Amsterdam,28
-2026-11-25,data-engineering,Data Engineering,NL,Netherlands,Utrecht,11
-2026-11-25,data-engineering,Data Engineering,NL,Netherlands,Rotterdam,3
-2026-11-25,devops,DevOps,BR,Brazil,São Paulo,8
-2026-11-25,spring-boot,Spring Boot,CH,Switzerland,Zurich,8
-2026-11-25,spring-boot,Spring Boot,CH,Switzerland,Bern,5
-2026-11-25,spring-boot,Spring Boot,CH,Switzerland,Lucerne,3
-2026-11-25,devops,DevOps,FR,France,Paris,173
-2026-11-25,devops,DevOps,FR,France,Toulouse,34
-2026-11-25,devops,DevOps,FR,France,Nantes,20
-2026-11-25,devops,DevOps,FR,France,Lyon,17
-2026-11-25,devops,DevOps,FR,France,Lille,17
-2026-11-25,devops,DevOps,FR,France,Boulogne-Billancourt,13
-2026-11-25,devops,DevOps,FR,France,Bordeaux,11
-2026-11-25,devops,DevOps,FR,France,Aix-en-Provence,11
-2026-11-25,data-analytics,Data Analytics,CH,Switzerland,Lausanne,3
-2026-11-25,data-analytics,Data Analytics,CH,Switzerland,Zurich,3
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lyon,5
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lille,3
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Metz,3
-2026-11-25,vue-nuxt,Vue.js / Nuxt.js,FR,France,Nantes,3
-2026-11-25,data-science,Data Science & ML,IN,India,Bangalore,67
-2026-11-25,data-science,Data Science & ML,IN,India,Hyderabad,14
-2026-11-25,data-science,Data Science & ML,IN,India,Chennai,4
-2026-11-25,data-science,Data Science & ML,IN,India,Pune,2
-2026-11-25,data-analytics,Data Analytics,UA,Ukraine,Київ,34
-2026-11-25,data-analytics,Data Analytics,UA,Ukraine,Львів,7
-2026-11-25,dotnet,.NET,GB,United Kingdom,London,9
-2026-11-25,devops,DevOps,IN,India,Bangalore,84
-2026-11-25,devops,DevOps,IN,India,Hyderabad,16
-2026-11-25,devops,DevOps,IN,India,Pune,4
-2026-11-25,devops,DevOps,IN,India,Chennai,2
-2026-11-25,devops,DevOps,CH,Switzerland,Zurich,32
-2026-11-25,devops,DevOps,CH,Switzerland,Bern,9
-2026-11-25,devops,DevOps,CH,Switzerland,Geneva,7
-2026-11-25,devops,DevOps,CH,Switzerland,Basel,3
-2026-11-25,devops,DevOps,CH,Switzerland,Zug,3
-2026-11-25,devops,DevOps,CH,Switzerland,Lausanne,2
-2026-11-25,data-engineering,Data Engineering,PL,Poland,Kraków,5
-2026-11-25,data-engineering,Data Engineering,PL,Poland,Warsaw,4
-2026-11-25,data-analytics,Data Analytics,IN,India,Bangalore,22
-2026-11-25,data-analytics,Data Analytics,IN,India,Hyderabad,8
-2026-11-25,symfony,Symfony,UA,Ukraine,Київ,4
-2026-11-25,dotnet,.NET,DE,Germany,Berlin,10
-2026-11-25,dotnet,.NET,DE,Germany,Dresden,3
-2026-11-25,dotnet,.NET,DE,Germany,Karlsruhe,3
-2026-11-25,dotnet,.NET,DE,Germany,Munich,2
-2026-11-25,go,Go,IN,India,Bangalore,9
-2026-11-25,devops,DevOps,NL,Netherlands,Amsterdam,39
-2026-11-25,devops,DevOps,NL,Netherlands,Utrecht,12
-2026-11-25,devops,DevOps,NL,Netherlands,Rotterdam,9
-2026-11-25,devops,DevOps,NL,Netherlands,Hilversum,4
-2026-11-25,devops,DevOps,NL,Netherlands,The Hague,3
-2026-11-25,devops,DevOps,NL,Netherlands,Eindhoven,3
-2026-11-25,devops,DevOps,NL,Netherlands,Enschede,3
-2026-11-25,devops,DevOps,NL,Netherlands,Delft,3
-2026-11-25,devops,DevOps,ES,Spain,Madrid,3
-2026-11-25,devops,DevOps,ES,Spain,Barcelona,2
-2026-11-25,react-native,React Native,FR,France,Paris,3
-2026-11-25,data-engineering,Data Engineering,CA,Canada,San Francisco,2
-2026-11-25,data-engineering,Data Engineering,CA,Canada,Toronto,2
-2026-11-25,android,Android,UA,Ukraine,Київ,4
-2026-11-25,android,Android,UA,Ukraine,Львів,2
-2026-11-25,go,Go,DE,Germany,Berlin,8
-2026-11-25,go,Go,DE,Germany,Hamburg,4
-2026-11-25,go,Go,DE,Germany,Munich,2
-2026-11-25,data-science,Data Science & ML,CO,Colombia,Bogotá,8
-2026-11-25,data-engineering,Data Engineering,CH,Switzerland,Zurich,18
-2026-11-25,data-engineering,Data Engineering,CH,Switzerland,Lausanne,3
-2026-11-25,data-engineering,Data Engineering,CH,Switzerland,Basel,2
-2026-11-25,devops,DevOps,HU,Hungary,Budapest,2
-2026-11-25,data-analytics,Data Analytics,US,United States,Santa Clara,10
-2026-11-25,data-analytics,Data Analytics,US,United States,Seattle,8
-2026-11-25,data-analytics,Data Analytics,US,United States,Austin,6
-2026-11-25,data-analytics,Data Analytics,US,United States,San Jose,4
-2026-11-25,data-analytics,Data Analytics,US,United States,Chicago,4
-2026-11-25,data-analytics,Data Analytics,US,United States,San Francisco,4
-2026-11-25,data-analytics,Data Analytics,US,United States,San Mateo,2
-2026-11-25,data-analytics,Data Analytics,RO,Romania,Timișoara,2
-2026-11-25,data-science,Data Science & ML,RO,Romania,Cluj-Napoca,4
-2026-11-25,android,Android,GB,United Kingdom,London,16
-2026-11-25,react-next,React / Next.js,FR,France,Paris,14
-2026-11-25,react-next,React / Next.js,FR,France,Lille,5
-2026-11-25,react-next,React / Next.js,FR,France,Nantes,5
-2026-11-25,react-next,React / Next.js,FR,France,Niort,3
-2026-11-25,react-next,React / Next.js,FR,France,Rennes,2
-2026-11-25,devops,DevOps,MX,Mexico,Ciudad De México,3
-2026-11-25,devops,DevOps,MX,Mexico,Mexico City,3
-2026-11-25,ios,iOS,DE,Germany,Berlin,4
-2026-11-25,ios,iOS,DE,Germany,Munich,2
-2026-11-25,flutter,Flutter,UA,Ukraine,Київ,2
-2026-11-25,devops,DevOps,MA,Morocco,Rabat,8
-2026-11-25,data-engineering,Data Engineering,RO,Romania,Timișoara,4
-2026-11-25,data-engineering,Data Engineering,RO,Romania,Bucharest,3
-2026-11-25,spring-boot,Spring Boot,NL,Netherlands,Amsterdam,10
-2026-11-25,spring-boot,Spring Boot,NL,Netherlands,Utrecht,5
-2026-11-25,devops,DevOps,GB,United Kingdom,London,192
-2026-11-25,devops,DevOps,GB,United Kingdom,Bristol,20
-2026-11-25,devops,DevOps,GB,United Kingdom,Manchester,9
-2026-11-25,devops,DevOps,GB,United Kingdom,Cambridge,9
-2026-11-25,devops,DevOps,GB,United Kingdom,Edinburgh,9
-2026-11-25,devops,DevOps,GB,United Kingdom,Belfast,4
-2026-11-25,devops,DevOps,GB,United Kingdom,Leeds,3
-2026-11-25,data-analytics,Data Analytics,NL,Netherlands,Amsterdam,16
-2026-11-25,data-analytics,Data Analytics,NL,Netherlands,Rotterdam,3
-2026-11-25,data-science,Data Science & ML,UA,Ukraine,Київ,14
-2026-11-25,data-science,Data Science & ML,UA,Ukraine,Львів,2
-2026-11-25,ruby-on-rails,Ruby on Rails,UA,Ukraine,Київ,3
-2026-11-25,devops,DevOps,RO,Romania,Timișoara,6
-2026-11-25,devops,DevOps,RO,Romania,Cluj-Napoca,5
-2026-11-25,devops,DevOps,RO,Romania,Bucharest,3
-2026-11-25,django,Django,GB,United Kingdom,London,15
-2026-11-25,data-engineering,Data Engineering,IN,India,Bangalore,39
-2026-11-25,data-engineering,Data Engineering,IN,India,Hyderabad,9
-2026-11-25,data-engineering,Data Engineering,IN,India,Chennai,5
-2026-11-25,devops,DevOps,PL,Poland,Warsaw,6
-2026-11-25,devops,DevOps,IL,Israel,Tel Aviv-Yafo,5
-2026-11-25,devops,DevOps,IL,Israel,Tel Aviv,2
-2026-11-25,dotnet,.NET,CH,Switzerland,Zurich,5
-2026-11-25,dotnet,.NET,CH,Switzerland,Bern,2
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,London,128
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,Manchester,5
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,City of Westminster,4
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,Leeds,3
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,Cambridge,3
-2026-11-25,data-engineering,Data Engineering,GB,United Kingdom,Belfast,2
-2026-11-25,go,Go,UA,Ukraine,Київ,4
-2026-11-25,django,Django,PL,Poland,Kraków,2
-2026-11-25,ios,iOS,UA,Ukraine,Київ,2
-2026-11-25,django,Django,UA,Ukraine,Київ,25
-2026-11-25,django,Django,UA,Ukraine,Львів,8
-2026-11-25,data-science,Data Science & ML,US,United States,Santa Clara,99
-2026-11-25,data-science,Data Science & ML,US,United States,San Francisco,64
-2026-11-25,data-science,Data Science & ML,US,United States,Sunnyvale,62
-2026-11-25,data-science,Data Science & ML,US,United States,Seattle,46
-2026-11-25,data-science,Data Science & ML,US,United States,Austin,32
-2026-11-25,data-science,Data Science & ML,US,United States,Mountain View,30
-2026-11-25,data-science,Data Science & ML,US,United States,New York,25
-2026-11-25,data-science,Data Science & ML,US,United States,San Jose,18
-2026-11-25,data-science,Data Science & ML,CH,Switzerland,Zurich,53
-2026-11-25,data-science,Data Science & ML,CH,Switzerland,Lausanne,8
-2026-11-25,devops,DevOps,UA,Ukraine,Київ,53
-2026-11-25,devops,DevOps,UA,Ukraine,Львів,14
-2026-11-25,devops,DevOps,UA,Ukraine,Дніпро,3
-2026-11-25,node-nestjs,Node.js / NestJS,FR,France,Paris,12
-2026-11-25,node-nestjs,Node.js / NestJS,FR,France,Lille,3
-2026-11-25,node-nestjs,Node.js / NestJS,FR,France,Bordeaux,2
-2026-11-25,node-nestjs,Node.js / NestJS,UA,Ukraine,Київ,15
-2026-11-25,node-nestjs,Node.js / NestJS,UA,Ukraine,Львів,6
-2026-11-25,data-engineering,Data Engineering,ES,Spain,Madrid,7
-2026-11-25,data-engineering,Data Engineering,ES,Spain,Barcelona,3
-2026-11-25,data-science,Data Science & ML,NL,Netherlands,Amsterdam,59
-2026-11-25,data-science,Data Science & ML,NL,Netherlands,Utrecht,12
-2026-11-25,data-science,Data Science & ML,NL,Netherlands,Rotterdam,7
-2026-11-25,data-science,Data Science & ML,NL,Netherlands,Eindhoven,3
-2026-11-25,spring-boot,Spring Boot,UA,Ukraine,Київ,17
-2026-11-25,spring-boot,Spring Boot,UA,Ukraine,Львів,7
-2026-11-25,node-nestjs,Node.js / NestJS,DE,Germany,Berlin,8
-2026-11-25,node-nestjs,Node.js / NestJS,DE,Germany,Hamburg,2
-2026-11-25,node-nestjs,Node.js / NestJS,DE,Germany,Munich,2
-2026-11-25,symfony,Symfony,FR,France,Paris,6
-2026-11-25,symfony,Symfony,FR,France,Nantes,2
-2026-11-25,,,US,United States,Santa Clara,199
-2026-11-25,,,US,United States,San Francisco,144
-2026-11-25,,,US,United States,Seattle,129
-2026-11-25,,,US,United States,Sunnyvale,105
-2026-11-25,,,US,United States,Austin,101
-2026-11-25,,,US,United States,San Jose,67
-2026-11-25,,,US,United States,Mountain View,55
-2026-11-25,,,US,United States,New York,51
-2026-11-25,,,US,United States,San Diego,36
-2026-11-25,,,US,United States,Bellevue,33
-2026-11-25,,,US,United States,Nashville,31
-2026-11-25,,,FR,France,Paris,700
-2026-11-25,,,FR,France,Toulouse,109
-2026-11-25,,,FR,France,Lille,91
-2026-11-25,,,FR,France,Nantes,76
-2026-11-25,,,FR,France,Lyon,75
-2026-11-25,,,FR,France,Bordeaux,44
-2026-11-25,,,FR,France,Boulogne-Billancourt,40
-2026-11-25,,,FR,France,Montpellier,40
-2026-11-25,,,FR,France,Rennes,34
-2026-11-25,,,FR,France,La Défense,28
-2026-11-25,,,FR,France,Aix-En-Provence,28
-2026-11-25,,,FR,France,Vélizy-Villacoublay,28
-2026-11-25,,,UA,Ukraine,Київ,244
-2026-11-25,,,UA,Ukraine,Львів,68
-2026-11-25,,,UA,Ukraine,Дніпро,11
-2026-11-25,,,UA,Ukraine,Харків,6
-2026-11-25,,,UA,Ukraine,Одеса,3
-2026-11-25,,,GB,United Kingdom,London,833
-2026-11-25,,,GB,United Kingdom,Bristol,36
-2026-11-25,,,GB,United Kingdom,Cambridge,28
-2026-11-25,,,GB,United Kingdom,Manchester,27
-2026-11-25,,,GB,United Kingdom,Cardiff,14
-2026-11-25,,,GB,United Kingdom,Edinburgh,13
-2026-11-25,,,GB,United Kingdom,Belfast,12
-2026-11-25,,,GB,United Kingdom,Reading,9
-2026-11-25,,,GB,United Kingdom,Leeds,9
-2026-11-25,,,GB,United Kingdom,Oxford,7
-2026-11-25,,,GB,United Kingdom,Glasgow,6
-2026-11-25,,,DE,Germany,Berlin,312
-2026-11-25,,,DE,Germany,Munich,181
-2026-11-25,,,DE,Germany,Hamburg,52
-2026-11-25,,,DE,Germany,Cologne,22
-2026-11-25,,,DE,Germany,Frankfurt am Main,19
-2026-11-25,,,DE,Germany,Heidelberg,11
-2026-11-25,,,DE,Germany,Leipzig,10
-2026-11-25,,,DE,Germany,Aachen,10
-2026-11-25,,,DE,Germany,Dresden,9
-2026-11-25,,,DE,Germany,Karlsruhe,8
-2026-11-25,,,DE,Germany,Stuttgart,7
-2026-11-25,,,IN,India,Bangalore,277
-2026-11-25,,,IN,India,Hyderabad,62
-2026-11-25,,,IN,India,Chennai,12
-2026-11-25,,,IN,India,Pune,11
-2026-11-25,,,IN,India,Noida,4
-2026-11-25,,,IN,India,Gurugram,3
-2026-11-25,,,NL,Netherlands,Amsterdam,177
-2026-11-25,,,NL,Netherlands,Utrecht,48
-2026-11-25,,,NL,Netherlands,Rotterdam,26
-2026-11-25,,,NL,Netherlands,The Hague,13
-2026-11-25,,,NL,Netherlands,Eindhoven,8
-2026-11-25,,,NL,Netherlands,Delft,7
-2026-11-25,,,NL,Netherlands,Zwolle,7
-2026-11-25,,,NL,Netherlands,Hilversum,5
-2026-11-25,,,NL,Netherlands,Almere,4
-2026-11-25,,,NL,Netherlands,Breda,4
-2026-11-25,,,NL,Netherlands,Enschede,3
-2026-11-25,,,CA,Canada,Toronto,31
-2026-11-25,,,CA,Canada,Vancouver,25
-2026-11-25,,,CA,Canada,San Francisco,20
-2026-11-25,,,CA,Canada,Montreal,18
-2026-11-25,,,CA,Canada,Waterloo,3
-2026-11-25,,,CA,Canada,Ottawa,2
-2026-11-25,,,BR,Brazil,São Paulo,32
-2026-11-25,,,BR,Brazil,Belo Horizonte,11
-2026-11-25,,,BR,Brazil,Campinas,11
-2026-11-25,,,ES,Spain,Barcelona,26
-2026-11-25,,,ES,Spain,Madrid,14
-2026-11-25,,,CH,Switzerland,Zurich,133
-2026-11-25,,,CH,Switzerland,Bern,23
-2026-11-25,,,CH,Switzerland,Geneva,20
-2026-11-25,,,CH,Switzerland,Lausanne,16
-2026-11-25,,,CH,Switzerland,Basel,6
-2026-11-25,,,CH,Switzerland,Zug,5
-2026-11-25,,,CH,Switzerland,Lucerne,4
-2026-11-25,,,CH,Switzerland,Luzern,2
-2026-11-25,,,PL,Poland,Warsaw,22
-2026-11-25,,,PL,Poland,Kraków,12
-2026-11-25,,,MX,Mexico,Mexico City,9
-2026-11-25,,,MX,Mexico,Ciudad De México,3
-2026-11-25,,,MX,Mexico,Guadalajara,2
-2026-11-25,,,PT,Portugal,Porto,6
-2026-11-25,,,PT,Portugal,Lisbon,5
-2026-11-25,,,RO,Romania,Timișoara,13
-2026-11-25,,,RO,Romania,Cluj-Napoca,12
-2026-11-25,,,RO,Romania,Iași,11
-2026-11-25,,,RO,Romania,Bucharest,10
-2026-11-25,,,PH,Philippines,Taguig,2
-2026-11-25,,,AR,Argentina,Buenos Aires,16
-2026-11-25,,,AR,Argentina,Córdoba,5
-2026-11-25,,,CN,China,Shanghai,9
-2026-11-25,,,CN,China,Shenzhen,4
-2026-11-25,,,CN,China,Beijing,2
-2026-11-25,,,IE,Ireland,Dublin,25
-2026-11-25,,,CO,Colombia,Bogotá,13
-2026-11-25,,,IL,Israel,Tel Aviv-Yafo,11
-2026-11-25,,,IL,Israel,Tel Aviv,8
-2026-11-25,,,AU,Australia,Sydney,35
-2026-11-25,,,AU,Australia,Melbourne,2
-2026-11-25,,,BE,Belgium,Brussels,15
-2026-11-25,,,JP,Japan,Tokyo,20
-2026-11-25,,,BG,Bulgaria,Sofia,3
-2026-11-25,,,SE,Sweden,Stockholm,9
-2026-11-25,,,MA,Morocco,Rabat,21
-2026-11-25,,,MA,Morocco,Casablanca,5
-2026-11-25,,,LU,Luxembourg,Luxembourg,5
-2026-11-25,,,RS,Serbia,Belgrade,2
-2026-11-25,,,CZ,Czechia,Brno,2
+2026-11-30,devops,DevOps,GB,United Kingdom,London,185
+2026-11-30,devops,DevOps,FR,France,Paris,183
+2026-11-30,devops,DevOps,DE,Germany,Berlin,92
+2026-11-30,devops,DevOps,US,United States,Santa Clara,60
+2026-11-30,devops,DevOps,IN,India,Bangalore,51
+2026-11-30,devops,DevOps,UA,Ukraine,Київ,42
+2026-11-30,devops,DevOps,US,United States,San Francisco,37
+2026-11-30,devops,DevOps,US,United States,Austin,36
+2026-11-30,devops,DevOps,NL,Netherlands,Amsterdam,34
+2026-11-30,devops,DevOps,CH,Switzerland,Zurich,34
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,London,295
+2026-11-30,data-science,Data Science & ML,FR,France,Paris,154
+2026-11-30,data-science,Data Science & ML,US,United States,Santa Clara,87
+2026-11-30,data-science,Data Science & ML,DE,Germany,Berlin,74
+2026-11-30,data-science,Data Science & ML,DE,Germany,Munich,71
+2026-11-30,data-science,Data Science & ML,US,United States,San Francisco,60
+2026-11-30,data-science,Data Science & ML,US,United States,Sunnyvale,58
+2026-11-30,data-science,Data Science & ML,CH,Switzerland,Zurich,54
+2026-11-30,data-science,Data Science & ML,NL,Netherlands,Amsterdam,46
+2026-11-30,data-science,Data Science & ML,US,United States,Seattle,46
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,London,117
+2026-11-30,data-engineering,Data Engineering,FR,France,Paris,95
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Berlin,33
+2026-11-30,data-engineering,Data Engineering,IN,India,Bangalore,31
+2026-11-30,data-engineering,Data Engineering,US,United States,Seattle,29
+2026-11-30,data-engineering,Data Engineering,FR,France,Toulouse,27
+2026-11-30,data-engineering,Data Engineering,FR,France,Lyon,26
+2026-11-30,data-engineering,Data Engineering,NL,Netherlands,Amsterdam,24
+2026-11-30,data-engineering,Data Engineering,CH,Switzerland,Zurich,21
+2026-11-30,data-engineering,Data Engineering,FR,France,Lille,20
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,London,83
+2026-11-30,data-analytics,Data Analytics,FR,France,Paris,68
+2026-11-30,data-analytics,Data Analytics,UA,Ukraine,Київ,28
+2026-11-30,data-analytics,Data Analytics,DE,Germany,Berlin,17
+2026-11-30,data-analytics,Data Analytics,IN,India,Bangalore,16
+2026-11-30,data-analytics,Data Analytics,NL,Netherlands,Amsterdam,15
+2026-11-30,data-analytics,Data Analytics,ES,Spain,Barcelona,15
+2026-11-30,data-analytics,Data Analytics,US,United States,Santa Clara,10
+2026-11-30,data-analytics,Data Analytics,FR,France,Massy,8
+2026-11-30,data-analytics,Data Analytics,FR,France,Lille,8
+2026-11-30,dotnet,.NET,FR,France,Paris,59
+2026-11-30,dotnet,.NET,UA,Ukraine,Київ,19
+2026-11-30,dotnet,.NET,GB,United Kingdom,London,9
+2026-11-30,dotnet,.NET,FR,France,Rennes,7
+2026-11-30,dotnet,.NET,DE,Germany,Berlin,7
+2026-11-30,dotnet,.NET,FR,France,Montpellier,5
+2026-11-30,dotnet,.NET,CH,Switzerland,Zurich,5
+2026-11-30,dotnet,.NET,FR,France,Châtillon,5
+2026-11-30,dotnet,.NET,UA,Ukraine,Львів,5
+2026-11-30,dotnet,.NET,FR,France,Strasbourg,4
+2026-11-30,spring-boot,Spring Boot,FR,France,Paris,34
+2026-11-30,spring-boot,Spring Boot,GB,United Kingdom,London,28
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Berlin,17
+2026-11-30,spring-boot,Spring Boot,UA,Ukraine,Київ,13
+2026-11-30,spring-boot,Spring Boot,FR,France,Nantes,12
+2026-11-30,spring-boot,Spring Boot,US,United States,Austin,11
+2026-11-30,spring-boot,Spring Boot,FR,France,Montpellier,9
+2026-11-30,spring-boot,Spring Boot,IN,India,Bangalore,9
+2026-11-30,spring-boot,Spring Boot,FR,France,Lyon,9
+2026-11-30,spring-boot,Spring Boot,FR,France,Lille,8
+2026-11-30,react-next,React / Next.js,FR,France,Paris,20
+2026-11-30,react-next,React / Next.js,GB,United Kingdom,London,10
+2026-11-30,react-next,React / Next.js,UA,Ukraine,Київ,8
+2026-11-30,react-next,React / Next.js,DE,Germany,Berlin,8
+2026-11-30,react-next,React / Next.js,FR,France,Lille,8
+2026-11-30,react-next,React / Next.js,FR,France,Nantes,4
+2026-11-30,react-next,React / Next.js,IN,India,Bangalore,4
+2026-11-30,react-next,React / Next.js,DE,Germany,Munich,4
+2026-11-30,react-next,React / Next.js,NL,Netherlands,Amsterdam,3
+2026-11-30,react-next,React / Next.js,FR,France,Floirac,3
+2026-11-30,django,Django,UA,Ukraine,Київ,22
+2026-11-30,django,Django,FR,France,Paris,18
+2026-11-30,django,Django,GB,United Kingdom,London,14
+2026-11-30,django,Django,DE,Germany,Berlin,7
+2026-11-30,django,Django,FR,France,Rennes,5
+2026-11-30,django,Django,UA,Ukraine,Львів,4
+2026-11-30,django,Django,FR,France,Boulogne-Billancourt,4
+2026-11-30,django,Django,FR,France,Toulouse,4
+2026-11-30,django,Django,FR,France,Montpellier,3
+2026-11-30,django,Django,CH,Switzerland,Bern,3
+2026-11-30,android,Android,GB,United Kingdom,London,20
+2026-11-30,android,Android,FR,France,Paris,10
+2026-11-30,android,Android,DE,Germany,Berlin,9
+2026-11-30,android,Android,IN,India,Bangalore,8
+2026-11-30,android,Android,CH,Switzerland,Zurich,7
+2026-11-30,android,Android,US,United States,San Francisco,6
+2026-11-30,android,Android,UA,Ukraine,Київ,4
+2026-11-30,android,Android,DE,Germany,Hamburg,3
+2026-11-30,android,Android,NL,Netherlands,Amsterdam,3
+2026-11-30,node-nestjs,Node.js / NestJS,UA,Ukraine,Київ,12
+2026-11-30,node-nestjs,Node.js / NestJS,FR,France,Paris,10
+2026-11-30,node-nestjs,Node.js / NestJS,DE,Germany,Berlin,6
+2026-11-30,node-nestjs,Node.js / NestJS,UA,Ukraine,Львів,5
+2026-11-30,node-nestjs,Node.js / NestJS,FR,France,Lille,3
+2026-11-30,node-nestjs,Node.js / NestJS,IN,India,Bangalore,3
+2026-11-30,node-nestjs,Node.js / NestJS,IE,Ireland,Dublin,3
+2026-11-30,node-nestjs,Node.js / NestJS,GB,United Kingdom,London,2
+2026-11-30,node-nestjs,Node.js / NestJS,NL,Netherlands,Amsterdam,2
+2026-11-30,node-nestjs,Node.js / NestJS,DE,Germany,Hamburg,2
+2026-11-30,ios,iOS,GB,United Kingdom,London,17
+2026-11-30,ios,iOS,FR,France,Paris,15
+2026-11-30,ios,iOS,US,United States,San Francisco,5
+2026-11-30,ios,iOS,DE,Germany,Berlin,4
+2026-11-30,ios,iOS,NL,Netherlands,Amsterdam,3
+2026-11-30,ios,iOS,IN,India,Bangalore,3
+2026-11-30,ios,iOS,BE,Belgium,Brussels,3
+2026-11-30,ios,iOS,US,United States,New York,3
+2026-11-30,ios,iOS,FR,France,Nantes,2
+2026-11-30,ios,iOS,DE,Germany,Munich,2
+2026-11-30,go,Go,FR,France,Paris,18
+2026-11-30,go,Go,DE,Germany,Berlin,12
+2026-11-30,go,Go,IN,India,Bangalore,7
+2026-11-30,go,Go,GB,United Kingdom,London,7
+2026-11-30,go,Go,DE,Germany,Hamburg,4
+2026-11-30,go,Go,UA,Ukraine,Київ,3
+2026-11-30,go,Go,NL,Netherlands,Amsterdam,3
+2026-11-30,go,Go,FR,France,Lyon,2
+2026-11-30,go,Go,DE,Germany,Munich,2
+2026-11-30,angular,Angular,FR,France,Paris,30
+2026-11-30,angular,Angular,FR,France,Lille,10
+2026-11-30,angular,Angular,FR,France,Toulouse,8
+2026-11-30,angular,Angular,FR,France,Montpellier,6
+2026-11-30,angular,Angular,FR,France,Boulogne-Billancourt,5
+2026-11-30,angular,Angular,CH,Switzerland,Zurich,3
+2026-11-30,angular,Angular,DE,Germany,Berlin,3
+2026-11-30,angular,Angular,CH,Switzerland,Bern,3
+2026-11-30,angular,Angular,FR,France,Aix-en-Provence,3
+2026-11-30,angular,Angular,FR,France,Annecy,2
+2026-11-30,ruby-on-rails,Ruby on Rails,GB,United Kingdom,London,8
+2026-11-30,ruby-on-rails,Ruby on Rails,DE,Germany,Berlin,4
+2026-11-30,ruby-on-rails,Ruby on Rails,UA,Ukraine,Київ,3
+2026-11-30,react-native,React Native,FR,France,Paris,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lyon,4
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lille,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Metz,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Nantes,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Paris,3
+2026-11-30,rust,Rust,DE,Germany,Berlin,5
+2026-11-30,rust,Rust,GB,United Kingdom,London,3
+2026-11-30,rust,Rust,FR,France,Toulouse,3
+2026-11-30,rust,Rust,UA,Ukraine,Київ,3
+2026-11-30,rust,Rust,DE,Germany,Munich,2
+2026-11-30,laravel,Laravel,FR,France,Paris,4
+2026-11-30,laravel,Laravel,UA,Ukraine,Київ,2
+2026-11-30,symfony,Symfony,FR,France,Paris,6
+2026-11-30,symfony,Symfony,DE,Germany,Berlin,4
+2026-11-30,symfony,Symfony,UA,Ukraine,Київ,4
+2026-11-30,flutter,Flutter,FR,France,Nantes,2
+2026-11-30,flutter,Flutter,UA,Ukraine,Київ,2
+2026-11-30,devops,DevOps,JP,Japan,Tokyo,8
+2026-11-30,devops,DevOps,BE,Belgium,Brussels,2
+2026-11-30,spring-boot,Spring Boot,IN,India,Bangalore,15
+2026-11-30,spring-boot,Spring Boot,FR,France,Paris,34
+2026-11-30,spring-boot,Spring Boot,FR,France,Nantes,12
+2026-11-30,spring-boot,Spring Boot,FR,France,Montpellier,9
+2026-11-30,spring-boot,Spring Boot,FR,France,Lyon,9
+2026-11-30,spring-boot,Spring Boot,FR,France,Lille,8
+2026-11-30,spring-boot,Spring Boot,FR,France,Niort,6
+2026-11-30,spring-boot,Spring Boot,FR,France,Bordeaux,4
+2026-11-30,spring-boot,Spring Boot,FR,France,Toulouse,4
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,London,90
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,Manchester,4
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,Belfast,3
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,Bristol,2
+2026-11-30,data-analytics,Data Analytics,GB,United Kingdom,Leeds,2
+2026-11-30,django,Django,DE,Germany,Berlin,7
+2026-11-30,django,Django,DE,Germany,Munich,2
+2026-11-30,data-science,Data Science & ML,IL,Israel,Tel Aviv,3
+2026-11-30,data-science,Data Science & ML,IL,Israel,Tel Aviv-Yafo,3
+2026-11-30,data-science,Data Science & ML,AR,Argentina,Buenos Aires,4
+2026-11-30,data-science,Data Science & ML,AU,Australia,Sydney,8
+2026-11-30,devops,DevOps,IE,Ireland,Dublin,12
+2026-11-30,angular,Angular,FR,France,Paris,30
+2026-11-30,angular,Angular,FR,France,Lille,10
+2026-11-30,angular,Angular,FR,France,Toulouse,8
+2026-11-30,angular,Angular,FR,France,Montpellier,6
+2026-11-30,angular,Angular,FR,France,Boulogne-Billancourt,5
+2026-11-30,angular,Angular,FR,France,Aix-en-Provence,3
+2026-11-30,angular,Angular,FR,France,Bordeaux,2
+2026-11-30,angular,Angular,FR,France,Annecy,2
+2026-11-30,dotnet,.NET,IN,India,Bangalore,2
+2026-11-30,laravel,Laravel,UA,Ukraine,Київ,2
+2026-11-30,django,Django,FR,France,Paris,18
+2026-11-30,django,Django,FR,France,Rennes,5
+2026-11-30,django,Django,FR,France,Boulogne-Billancourt,4
+2026-11-30,django,Django,FR,France,Toulouse,4
+2026-11-30,django,Django,FR,France,Montpellier,3
+2026-11-30,django,Django,FR,France,Lille,2
+2026-11-30,spring-boot,Spring Boot,US,United States,Austin,11
+2026-11-30,spring-boot,Spring Boot,US,United States,Nashville,3
+2026-11-30,data-science,Data Science & ML,MA,Morocco,Casablanca,3
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,London,295
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Cambridge,13
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Cardiff,10
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Manchester,8
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Bristol,8
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Oxford,7
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,City of Westminster,2
+2026-11-30,data-science,Data Science & ML,GB,United Kingdom,Belfast,2
+2026-11-30,data-science,Data Science & ML,CN,China,Shanghai,3
+2026-11-30,data-science,Data Science & ML,CN,China,Shenzhen,3
+2026-11-30,data-engineering,Data Engineering,UA,Ukraine,Київ,18
+2026-11-30,data-engineering,Data Engineering,UA,Ukraine,Львів,5
+2026-11-30,dotnet,.NET,FR,France,Paris,59
+2026-11-30,dotnet,.NET,FR,France,Rennes,7
+2026-11-30,dotnet,.NET,FR,France,Montpellier,5
+2026-11-30,dotnet,.NET,FR,France,Châtillon,5
+2026-11-30,dotnet,.NET,FR,France,Toulouse,4
+2026-11-30,dotnet,.NET,FR,France,Strasbourg,4
+2026-11-30,dotnet,.NET,FR,France,Lille,3
+2026-11-30,dotnet,.NET,FR,France,La Défense,3
+2026-11-30,go,Go,GB,United Kingdom,London,7
+2026-11-30,react-next,React / Next.js,DE,Germany,Berlin,8
+2026-11-30,react-next,React / Next.js,DE,Germany,Munich,4
+2026-11-30,data-analytics,Data Analytics,ES,Spain,Barcelona,15
+2026-11-30,react-next,React / Next.js,IN,India,Bangalore,6
+2026-11-30,data-analytics,Data Analytics,BR,Brazil,São Paulo,2
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Berlin,33
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Munich,20
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Cologne,7
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Hamburg,6
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Frankfurt am Main,4
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Dresden,3
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Stuttgart,2
+2026-11-30,data-engineering,Data Engineering,DE,Germany,Hanover,2
+2026-11-30,react-next,React / Next.js,UA,Ukraine,Київ,8
+2026-11-30,react-next,React / Next.js,UA,Ukraine,Львів,2
+2026-11-30,ios,iOS,FR,France,Paris,15
+2026-11-30,ios,iOS,FR,France,Nantes,2
+2026-11-30,devops,DevOps,DE,Germany,Berlin,92
+2026-11-30,devops,DevOps,DE,Germany,Munich,33
+2026-11-30,devops,DevOps,DE,Germany,Hamburg,10
+2026-11-30,devops,DevOps,DE,Germany,Frankfurt am Main,7
+2026-11-30,devops,DevOps,DE,Germany,Cologne,5
+2026-11-30,devops,DevOps,DE,Germany,Leipzig,4
+2026-11-30,devops,DevOps,DE,Germany,Stuttgart,3
+2026-11-30,devops,DevOps,DE,Germany,Darmstadt,3
+2026-11-30,data-analytics,Data Analytics,AR,Argentina,Buenos Aires,5
+2026-11-30,data-engineering,Data Engineering,FR,France,Paris,95
+2026-11-30,data-engineering,Data Engineering,FR,France,Toulouse,27
+2026-11-30,data-engineering,Data Engineering,FR,France,Lyon,26
+2026-11-30,data-engineering,Data Engineering,FR,France,Lille,20
+2026-11-30,data-engineering,Data Engineering,FR,France,Nantes,15
+2026-11-30,data-engineering,Data Engineering,FR,France,Niort,8
+2026-11-30,data-engineering,Data Engineering,FR,France,Châtillon,7
+2026-11-30,data-engineering,Data Engineering,FR,France,La Défense,7
+2026-11-30,data-science,Data Science & ML,FR,France,Paris,154
+2026-11-30,data-science,Data Science & ML,FR,France,Toulouse,18
+2026-11-30,data-science,Data Science & ML,FR,France,Bordeaux,12
+2026-11-30,data-science,Data Science & ML,FR,France,Lille,9
+2026-11-30,data-science,Data Science & ML,FR,France,Lyon,8
+2026-11-30,data-science,Data Science & ML,FR,France,Nantes,8
+2026-11-30,data-science,Data Science & ML,FR,France,Boulogne-Billancourt,7
+2026-11-30,data-science,Data Science & ML,FR,France,Levallois-Perret,6
+2026-11-30,spring-boot,Spring Boot,GB,United Kingdom,London,28
+2026-11-30,dotnet,.NET,NL,Netherlands,Amsterdam,3
+2026-11-30,dotnet,.NET,NL,Netherlands,Zwolle,2
+2026-11-30,data-analytics,Data Analytics,FR,France,Paris,68
+2026-11-30,data-analytics,Data Analytics,FR,France,Lille,8
+2026-11-30,data-analytics,Data Analytics,FR,France,Massy,8
+2026-11-30,data-analytics,Data Analytics,FR,France,Lyon,7
+2026-11-30,data-analytics,Data Analytics,FR,France,Vélizy-Villacoublay,6
+2026-11-30,data-analytics,Data Analytics,FR,France,Niort,4
+2026-11-30,data-analytics,Data Analytics,FR,France,Marseille,3
+2026-11-30,data-analytics,Data Analytics,FR,France,Tours,3
+2026-11-30,ruby-on-rails,Ruby on Rails,GB,United Kingdom,London,8
+2026-11-30,devops,DevOps,SE,Sweden,Stockholm,3
+2026-11-30,data-science,Data Science & ML,DE,Germany,Munich,77
+2026-11-30,data-science,Data Science & ML,DE,Germany,Berlin,74
+2026-11-30,data-science,Data Science & ML,DE,Germany,Hamburg,14
+2026-11-30,data-science,Data Science & ML,DE,Germany,Cologne,7
+2026-11-30,data-science,Data Science & ML,DE,Germany,Aachen,4
+2026-11-30,data-science,Data Science & ML,DE,Germany,Frankfurt am Main,4
+2026-11-30,data-science,Data Science & ML,DE,Germany,Heidelberg,4
+2026-11-30,devops,DevOps,CA,Canada,Toronto,19
+2026-11-30,devops,DevOps,CA,Canada,Vancouver,6
+2026-11-30,devops,DevOps,CA,Canada,San Francisco,2
+2026-11-30,data-science,Data Science & ML,SE,Sweden,Stockholm,6
+2026-11-30,react-next,React / Next.js,GB,United Kingdom,London,10
+2026-11-30,data-engineering,Data Engineering,MX,Mexico,Mexico City,3
+2026-11-30,ios,iOS,US,United States,San Francisco,5
+2026-11-30,ios,iOS,US,United States,New York,3
+2026-11-30,devops,DevOps,PT,Portugal,Porto,3
+2026-11-30,data-engineering,Data Engineering,BR,Brazil,São Paulo,5
+2026-11-30,devops,DevOps,AU,Australia,Sydney,15
+2026-11-30,android,Android,IN,India,Bangalore,8
+2026-11-30,android,Android,IN,India,Hyderabad,2
+2026-11-30,rust,Rust,DE,Germany,Berlin,5
+2026-11-30,rust,Rust,DE,Germany,Munich,2
+2026-11-30,android,Android,FR,France,Paris,10
+2026-11-30,android,Android,FR,France,Montpellier,2
+2026-11-30,android,Android,FR,France,Nantes,2
+2026-11-30,ios,iOS,IN,India,Bangalore,3
+2026-11-30,ios,iOS,GB,United Kingdom,London,17
+2026-11-30,data-science,Data Science & ML,PL,Poland,Warsaw,5
+2026-11-30,data-science,Data Science & ML,CA,Canada,San Francisco,12
+2026-11-30,data-science,Data Science & ML,CA,Canada,Vancouver,9
+2026-11-30,data-science,Data Science & ML,CA,Canada,Toronto,7
+2026-11-30,rust,Rust,FR,France,Toulouse,3
+2026-11-30,devops,DevOps,US,United States,Santa Clara,60
+2026-11-30,devops,DevOps,US,United States,San Francisco,37
+2026-11-30,devops,DevOps,US,United States,Austin,36
+2026-11-30,devops,DevOps,US,United States,Seattle,21
+2026-11-30,devops,DevOps,US,United States,Nashville,18
+2026-11-30,devops,DevOps,US,United States,San Diego,15
+2026-11-30,devops,DevOps,US,United States,Sunnyvale,12
+2026-11-30,devops,DevOps,US,United States,San Jose,11
+2026-11-30,dotnet,.NET,UA,Ukraine,Київ,19
+2026-11-30,dotnet,.NET,UA,Ukraine,Львів,5
+2026-11-30,dotnet,.NET,UA,Ukraine,Харків,2
+2026-11-30,data-engineering,Data Engineering,US,United States,Seattle,29
+2026-11-30,data-engineering,Data Engineering,US,United States,San Francisco,20
+2026-11-30,data-engineering,Data Engineering,US,United States,Santa Clara,13
+2026-11-30,data-engineering,Data Engineering,US,United States,New York,12
+2026-11-30,data-engineering,Data Engineering,US,United States,Bellevue,11
+2026-11-30,data-engineering,Data Engineering,US,United States,Austin,9
+2026-11-30,data-engineering,Data Engineering,US,United States,San Jose,5
+2026-11-30,data-engineering,Data Engineering,US,United States,Mountain View,4
+2026-11-30,spring-boot,Spring Boot,PL,Poland,Warsaw,4
+2026-11-30,data-science,Data Science & ML,IE,Ireland,Dublin,8
+2026-11-30,android,Android,US,United States,San Francisco,6
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Berlin,17
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Munich,6
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Cologne,5
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Bonn,3
+2026-11-30,spring-boot,Spring Boot,DE,Germany,Hamburg,2
+2026-11-30,data-science,Data Science & ML,BR,Brazil,São Paulo,8
+2026-11-30,go,Go,FR,France,Paris,18
+2026-11-30,go,Go,FR,France,Lyon,2
+2026-11-30,android,Android,DE,Germany,Berlin,9
+2026-11-30,android,Android,DE,Germany,Hamburg,3
+2026-11-30,android,Android,ES,Spain,Barcelona,2
+2026-11-30,data-analytics,Data Analytics,DE,Germany,Berlin,17
+2026-11-30,data-analytics,Data Analytics,DE,Germany,Munich,9
+2026-11-30,data-analytics,Data Analytics,DE,Germany,Hamburg,6
+2026-11-30,data-science,Data Science & ML,ES,Spain,Barcelona,4
+2026-11-30,data-science,Data Science & ML,ES,Spain,Madrid,2
+2026-11-30,data-engineering,Data Engineering,NL,Netherlands,Amsterdam,24
+2026-11-30,data-engineering,Data Engineering,NL,Netherlands,Utrecht,6
+2026-11-30,data-engineering,Data Engineering,NL,Netherlands,Rotterdam,4
+2026-11-30,devops,DevOps,BR,Brazil,São Paulo,8
+2026-11-30,spring-boot,Spring Boot,CH,Switzerland,Zurich,8
+2026-11-30,spring-boot,Spring Boot,CH,Switzerland,Bern,4
+2026-11-30,spring-boot,Spring Boot,CH,Switzerland,Lucerne,3
+2026-11-30,devops,DevOps,FR,France,Paris,183
+2026-11-30,devops,DevOps,FR,France,Toulouse,31
+2026-11-30,devops,DevOps,FR,France,Lille,18
+2026-11-30,devops,DevOps,FR,France,Nantes,14
+2026-11-30,devops,DevOps,FR,France,Montpellier,12
+2026-11-30,devops,DevOps,FR,France,Lyon,12
+2026-11-30,devops,DevOps,FR,France,Rennes,11
+2026-11-30,devops,DevOps,FR,France,Boulogne-Billancourt,10
+2026-11-30,data-analytics,Data Analytics,CH,Switzerland,Bern,3
+2026-11-30,data-analytics,Data Analytics,CH,Switzerland,Lausanne,2
+2026-11-30,data-analytics,Data Analytics,CH,Switzerland,Zurich,2
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lyon,4
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Lille,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Metz,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Nantes,3
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,FR,France,Paris,3
+2026-11-30,data-science,Data Science & ML,IN,India,Bangalore,51
+2026-11-30,data-science,Data Science & ML,IN,India,Hyderabad,14
+2026-11-30,data-science,Data Science & ML,IN,India,Chennai,4
+2026-11-30,data-analytics,Data Analytics,UA,Ukraine,Київ,28
+2026-11-30,data-analytics,Data Analytics,UA,Ukraine,Львів,6
+2026-11-30,dotnet,.NET,GB,United Kingdom,London,9
+2026-11-30,devops,DevOps,IN,India,Bangalore,74
+2026-11-30,devops,DevOps,IN,India,Hyderabad,16
+2026-11-30,devops,DevOps,IN,India,Noida,3
+2026-11-30,devops,DevOps,CH,Switzerland,Zurich,34
+2026-11-30,devops,DevOps,CH,Switzerland,Bern,8
+2026-11-30,devops,DevOps,CH,Switzerland,Geneva,8
+2026-11-30,devops,DevOps,CH,Switzerland,Basel,3
+2026-11-30,devops,DevOps,CH,Switzerland,Zug,2
+2026-11-30,data-engineering,Data Engineering,PL,Poland,Warsaw,5
+2026-11-30,data-analytics,Data Analytics,IN,India,Bangalore,20
+2026-11-30,data-analytics,Data Analytics,IN,India,Hyderabad,5
+2026-11-30,symfony,Symfony,UA,Ukraine,Київ,4
+2026-11-30,dotnet,.NET,DE,Germany,Berlin,7
+2026-11-30,dotnet,.NET,DE,Germany,Dresden,3
+2026-11-30,dotnet,.NET,DE,Germany,Munich,3
+2026-11-30,dotnet,.NET,DE,Germany,Karlsruhe,2
+2026-11-30,go,Go,IN,India,Bangalore,7
+2026-11-30,devops,DevOps,NL,Netherlands,Amsterdam,34
+2026-11-30,devops,DevOps,NL,Netherlands,Rotterdam,9
+2026-11-30,devops,DevOps,NL,Netherlands,Utrecht,9
+2026-11-30,devops,DevOps,NL,Netherlands,The Hague,4
+2026-11-30,devops,DevOps,ES,Spain,Barcelona,2
+2026-11-30,devops,DevOps,ES,Spain,Madrid,2
+2026-11-30,react-native,React Native,FR,France,Paris,3
+2026-11-30,data-engineering,Data Engineering,CA,Canada,San Francisco,3
+2026-11-30,data-engineering,Data Engineering,CA,Canada,Toronto,3
+2026-11-30,android,Android,UA,Ukraine,Київ,4
+2026-11-30,go,Go,DE,Germany,Berlin,12
+2026-11-30,go,Go,DE,Germany,Hamburg,4
+2026-11-30,go,Go,DE,Germany,Munich,2
+2026-11-30,data-science,Data Science & ML,CO,Colombia,Bogotá,9
+2026-11-30,data-engineering,Data Engineering,CH,Switzerland,Zurich,21
+2026-11-30,data-engineering,Data Engineering,CH,Switzerland,Basel,2
+2026-11-30,data-engineering,Data Engineering,CH,Switzerland,Lausanne,2
+2026-11-30,data-analytics,Data Analytics,US,United States,Santa Clara,10
+2026-11-30,data-analytics,Data Analytics,US,United States,Seattle,8
+2026-11-30,data-analytics,Data Analytics,US,United States,Austin,6
+2026-11-30,data-analytics,Data Analytics,US,United States,San Jose,3
+2026-11-30,data-analytics,Data Analytics,US,United States,Chicago,3
+2026-11-30,data-analytics,Data Analytics,US,United States,San Francisco,2
+2026-11-30,data-analytics,Data Analytics,US,United States,San Mateo,2
+2026-11-30,data-analytics,Data Analytics,US,United States,New York,2
+2026-11-30,node-nestjs,Node.js / NestJS,IN,India,Bangalore,3
+2026-11-30,data-analytics,Data Analytics,RO,Romania,Timișoara,2
+2026-11-30,data-science,Data Science & ML,RO,Romania,Cluj-Napoca,4
+2026-11-30,android,Android,GB,United Kingdom,London,20
+2026-11-30,android,Android,NL,Netherlands,Amsterdam,3
+2026-11-30,react-next,React / Next.js,FR,France,Paris,20
+2026-11-30,react-next,React / Next.js,FR,France,Lille,8
+2026-11-30,react-next,React / Next.js,FR,France,Nantes,4
+2026-11-30,react-next,React / Next.js,FR,France,Niort,3
+2026-11-30,react-next,React / Next.js,FR,France,Floirac,3
+2026-11-30,react-next,React / Next.js,FR,France,Boulogne-Billancourt,2
+2026-11-30,react-next,React / Next.js,FR,France,Rennes,2
+2026-11-30,devops,DevOps,MX,Mexico,Mexico City,3
+2026-11-30,ios,iOS,DE,Germany,Berlin,4
+2026-11-30,ios,iOS,DE,Germany,Munich,2
+2026-11-30,flutter,Flutter,UA,Ukraine,Київ,2
+2026-11-30,devops,DevOps,MA,Morocco,Casablanca,5
+2026-11-30,devops,DevOps,MA,Morocco,Rabat,3
+2026-11-30,data-engineering,Data Engineering,RO,Romania,Timișoara,4
+2026-11-30,spring-boot,Spring Boot,NL,Netherlands,Amsterdam,7
+2026-11-30,devops,DevOps,GB,United Kingdom,London,192
+2026-11-30,devops,DevOps,GB,United Kingdom,Bristol,23
+2026-11-30,devops,DevOps,GB,United Kingdom,Manchester,10
+2026-11-30,devops,DevOps,GB,United Kingdom,Edinburgh,10
+2026-11-30,devops,DevOps,GB,United Kingdom,Cambridge,9
+2026-11-30,devops,DevOps,GB,United Kingdom,Belfast,5
+2026-11-30,devops,DevOps,GB,United Kingdom,Leeds,4
+2026-11-30,data-analytics,Data Analytics,NL,Netherlands,Amsterdam,15
+2026-11-30,data-analytics,Data Analytics,NL,Netherlands,Rotterdam,3
+2026-11-30,data-analytics,Data Analytics,NL,Netherlands,Almere,2
+2026-11-30,data-science,Data Science & ML,UA,Ukraine,Київ,12
+2026-11-30,data-science,Data Science & ML,UA,Ukraine,Львів,2
+2026-11-30,ruby-on-rails,Ruby on Rails,UA,Ukraine,Київ,3
+2026-11-30,devops,DevOps,RO,Romania,Cluj-Napoca,5
+2026-11-30,devops,DevOps,RO,Romania,Timișoara,5
+2026-11-30,devops,DevOps,RO,Romania,Bucharest,3
+2026-11-30,django,Django,GB,United Kingdom,London,14
+2026-11-30,data-engineering,Data Engineering,IN,India,Bangalore,40
+2026-11-30,data-engineering,Data Engineering,IN,India,Hyderabad,9
+2026-11-30,data-engineering,Data Engineering,IN,India,Chennai,5
+2026-11-30,devops,DevOps,PL,Poland,Warsaw,4
+2026-11-30,devops,DevOps,IL,Israel,Tel Aviv,2
+2026-11-30,dotnet,.NET,CH,Switzerland,Zurich,5
+2026-11-30,dotnet,.NET,CH,Switzerland,Bern,2
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,London,125
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,Leeds,4
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,City of Westminster,4
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,Manchester,3
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,Cambridge,3
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,Bristol,2
+2026-11-30,data-engineering,Data Engineering,GB,United Kingdom,Belfast,2
+2026-11-30,go,Go,UA,Ukraine,Київ,3
+2026-11-30,django,Django,PL,Poland,Kraków,2
+2026-11-30,django,Django,UA,Ukraine,Київ,22
+2026-11-30,django,Django,UA,Ukraine,Львів,4
+2026-11-30,data-science,Data Science & ML,US,United States,Santa Clara,87
+2026-11-30,data-science,Data Science & ML,US,United States,San Francisco,60
+2026-11-30,data-science,Data Science & ML,US,United States,Sunnyvale,58
+2026-11-30,data-science,Data Science & ML,US,United States,Seattle,46
+2026-11-30,data-science,Data Science & ML,US,United States,Mountain View,33
+2026-11-30,data-science,Data Science & ML,US,United States,Austin,27
+2026-11-30,data-science,Data Science & ML,US,United States,New York,23
+2026-11-30,data-science,Data Science & ML,US,United States,San Jose,15
+2026-11-30,data-science,Data Science & ML,CH,Switzerland,Zurich,54
+2026-11-30,data-science,Data Science & ML,CH,Switzerland,Lausanne,8
+2026-11-30,devops,DevOps,IT,Italy,Milan,2
+2026-11-30,devops,DevOps,UA,Ukraine,Київ,42
+2026-11-30,devops,DevOps,UA,Ukraine,Львів,9
+2026-11-30,devops,DevOps,UA,Ukraine,Дніпро,3
+2026-11-30,node-nestjs,Node.js / NestJS,FR,France,Paris,10
+2026-11-30,node-nestjs,Node.js / NestJS,FR,France,Lille,3
+2026-11-30,node-nestjs,Node.js / NestJS,UA,Ukraine,Київ,12
+2026-11-30,node-nestjs,Node.js / NestJS,UA,Ukraine,Львів,5
+2026-11-30,data-engineering,Data Engineering,ES,Spain,Madrid,5
+2026-11-30,data-engineering,Data Engineering,ES,Spain,Barcelona,2
+2026-11-30,data-science,Data Science & ML,NL,Netherlands,Amsterdam,46
+2026-11-30,data-science,Data Science & ML,NL,Netherlands,Utrecht,8
+2026-11-30,data-science,Data Science & ML,NL,Netherlands,Rotterdam,7
+2026-11-30,data-science,Data Science & ML,NL,Netherlands,Eindhoven,2
+2026-11-30,spring-boot,Spring Boot,UA,Ukraine,Київ,13
+2026-11-30,spring-boot,Spring Boot,UA,Ukraine,Львів,4
+2026-11-30,node-nestjs,Node.js / NestJS,DE,Germany,Berlin,6
+2026-11-30,node-nestjs,Node.js / NestJS,DE,Germany,Hamburg,2
+2026-11-30,symfony,Symfony,FR,France,Paris,6
+2026-11-30,,,US,United States,Santa Clara,179
+2026-11-30,,,US,United States,San Francisco,131
+2026-11-30,,,US,United States,Seattle,114
+2026-11-30,,,US,United States,Sunnyvale,95
+2026-11-30,,,US,United States,Austin,94
+2026-11-30,,,US,United States,San Jose,60
+2026-11-30,,,US,United States,New York,52
+2026-11-30,,,US,United States,Mountain View,50
+2026-11-30,,,US,United States,San Diego,33
+2026-11-30,,,US,United States,Bellevue,29
+2026-11-30,,,US,United States,Nashville,28
+2026-11-30,,,FR,France,Paris,732
+2026-11-30,,,FR,France,Toulouse,104
+2026-11-30,,,FR,France,Lille,94
+2026-11-30,,,FR,France,Lyon,76
+2026-11-30,,,FR,France,Nantes,70
+2026-11-30,,,FR,France,Bordeaux,41
+2026-11-30,,,FR,France,Montpellier,40
+2026-11-30,,,FR,France,Boulogne-Billancourt,40
+2026-11-30,,,FR,France,Rennes,34
+2026-11-30,,,FR,France,Niort,33
+2026-11-30,,,FR,France,La Défense,26
+2026-11-30,,,FR,France,Aix-en-Provence,25
+2026-11-30,,,UA,Ukraine,Київ,197
+2026-11-30,,,UA,Ukraine,Львів,47
+2026-11-30,,,UA,Ukraine,Дніпро,11
+2026-11-30,,,UA,Ukraine,Харків,6
+2026-11-30,,,UA,Ukraine,Одеса,3
+2026-11-30,,,GB,United Kingdom,London,843
+2026-11-30,,,GB,United Kingdom,Bristol,36
+2026-11-30,,,GB,United Kingdom,Manchester,29
+2026-11-30,,,GB,United Kingdom,Cambridge,26
+2026-11-30,,,GB,United Kingdom,Cardiff,15
+2026-11-30,,,GB,United Kingdom,Belfast,14
+2026-11-30,,,GB,United Kingdom,Edinburgh,14
+2026-11-30,,,GB,United Kingdom,Leeds,11
+2026-11-30,,,GB,United Kingdom,Oxford,8
+2026-11-30,,,GB,United Kingdom,City of Westminster,7
+2026-11-30,,,GB,United Kingdom,Reading,6
+2026-11-30,,,DE,Germany,Berlin,304
+2026-11-30,,,DE,Germany,Munich,170
+2026-11-30,,,DE,Germany,Hamburg,51
+2026-11-30,,,DE,Germany,Cologne,34
+2026-11-30,,,DE,Germany,Frankfurt am Main,17
+2026-11-30,,,DE,Germany,Leipzig,9
+2026-11-30,,,DE,Germany,Dresden,9
+2026-11-30,,,DE,Germany,Aachen,9
+2026-11-30,,,DE,Germany,Heidelberg,9
+2026-11-30,,,DE,Germany,Stuttgart,8
+2026-11-30,,,IN,India,Bangalore,244
+2026-11-30,,,IN,India,Hyderabad,54
+2026-11-30,,,IN,India,Chennai,10
+2026-11-30,,,IN,India,Pune,6
+2026-11-30,,,IN,India,Noida,5
+2026-11-30,,,IN,India,Gurugram,3
+2026-11-30,,,IN,India,Mumbai,2
+2026-11-30,,,CA,Canada,Toronto,32
+2026-11-30,,,CA,Canada,Vancouver,22
+2026-11-30,,,CA,Canada,San Francisco,17
+2026-11-30,,,CA,Canada,Montreal,11
+2026-11-30,,,CA,Canada,Waterloo,3
+2026-11-30,,,CA,Canada,Ottawa,2
+2026-11-30,,,BR,Brazil,São Paulo,30
+2026-11-30,,,BR,Brazil,Belo Horizonte,10
+2026-11-30,,,BR,Brazil,Campinas,10
+2026-11-30,,,NL,Netherlands,Amsterdam,148
+2026-11-30,,,NL,Netherlands,Utrecht,26
+2026-11-30,,,NL,Netherlands,Rotterdam,25
+2026-11-30,,,NL,Netherlands,The Hague,8
+2026-11-30,,,NL,Netherlands,Delft,6
+2026-11-30,,,NL,Netherlands,Zwolle,5
+2026-11-30,,,NL,Netherlands,Breda,5
+2026-11-30,,,NL,Netherlands,Eindhoven,5
+2026-11-30,,,NL,Netherlands,Almere,4
+2026-11-30,,,NL,Netherlands,Hilversum,2
+2026-11-30,,,ES,Spain,Barcelona,25
+2026-11-30,,,ES,Spain,Madrid,10
+2026-11-30,,,CH,Switzerland,Zurich,141
+2026-11-30,,,CH,Switzerland,Bern,26
+2026-11-30,,,CH,Switzerland,Geneva,19
+2026-11-30,,,CH,Switzerland,Lausanne,13
+2026-11-30,,,CH,Switzerland,Basel,6
+2026-11-30,,,CH,Switzerland,Lucerne,5
+2026-11-30,,,CH,Switzerland,Zug,4
+2026-11-30,,,PL,Poland,Warsaw,22
+2026-11-30,,,PL,Poland,Kraków,5
+2026-11-30,,,MX,Mexico,Mexico City,9
+2026-11-30,,,PT,Portugal,Lisbon,6
+2026-11-30,,,PT,Portugal,Porto,6
+2026-11-30,,,RO,Romania,Cluj-Napoca,12
+2026-11-30,,,RO,Romania,Timișoara,12
+2026-11-30,,,RO,Romania,Iași,9
+2026-11-30,,,RO,Romania,Bucharest,8
+2026-11-30,,,PH,Philippines,Taguig,2
+2026-11-30,,,AR,Argentina,Buenos Aires,16
+2026-11-30,,,AR,Argentina,Córdoba,5
+2026-11-30,,,CO,Colombia,Bogotá,13
+2026-11-30,,,IE,Ireland,Dublin,26
+2026-11-30,,,CN,China,Shanghai,6
+2026-11-30,,,CN,China,Shenzhen,5
+2026-11-30,,,IL,Israel,Tel Aviv,7
+2026-11-30,,,IL,Israel,Tel Aviv-Yafo,7
+2026-11-30,,,AU,Australia,Sydney,27
+2026-11-30,,,AU,Australia,Melbourne,3
+2026-11-30,,,VN,Vietnam,Hồ Chí Minh,2
+2026-11-30,,,BE,Belgium,Brussels,14
+2026-11-30,,,BG,Bulgaria,Sofia,3
+2026-11-30,,,JP,Japan,Tokyo,16
+2026-11-30,,,SE,Sweden,Stockholm,9
+2026-11-30,,,IT,Italy,Milan,2
+2026-11-30,,,MA,Morocco,Rabat,17
+2026-11-30,,,MA,Morocco,Casablanca,8
+2026-11-30,,,RS,Serbia,Belgrade,2
+2026-11-30,,,CZ,Czechia,Brno,2

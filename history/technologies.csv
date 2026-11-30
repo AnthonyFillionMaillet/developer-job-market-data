@@ -19,3 +19,23 @@ date,technology,technology_name,open_jobs,companies,countries,new_jobs_7d,remote
 2026-11-25,rust,Rust,88,52,17,4,56,17,3,126000,,https://sharpskill.dev/en/jobs/rust
 2026-11-25,symfony,Symfony,66,45,12,15,39,30,12,57000,,https://sharpskill.dev/en/jobs/symfony
 2026-11-25,flutter,Flutter,47,31,12,7,66,13,2,,,https://sharpskill.dev/en/jobs/flutter
+2026-11-30,devops,DevOps,4549,1822,69,676,55,24,8,123000,475,https://sharpskill.dev/en/jobs/devops
+2026-11-30,data-science,Data Science & ML,3557,1292,65,423,45,23,5,159000,500,https://sharpskill.dev/en/jobs/data-science
+2026-11-30,data-engineering,Data Engineering,2162,1034,56,344,50,27,10,120000,475,https://sharpskill.dev/en/jobs/data-engineering
+2026-11-30,data-analytics,Data Analytics,1700,982,62,288,62,31,9,106000,465,https://sharpskill.dev/en/jobs/data-analytics
+2026-11-30,dotnet,.NET,816,455,40,149,57,26,16,89000,515,https://sharpskill.dev/en/jobs/dotnet
+2026-11-30,spring-boot,Spring Boot,753,376,50,109,46,22,15,90000,445,https://sharpskill.dev/en/jobs/spring-boot
+2026-11-30,react-next,React / Next.js,489,310,42,75,63,21,14,96000,460,https://sharpskill.dev/en/jobs/react-next
+2026-11-30,django,Django,370,229,28,41,53,17,12,88000,425,https://sharpskill.dev/en/jobs/django
+2026-11-30,android,Android,342,148,38,76,57,20,8,113000,450,https://sharpskill.dev/en/jobs/android
+2026-11-30,node-nestjs,Node.js / NestJS,294,197,35,42,67,17,15,81000,450,https://sharpskill.dev/en/jobs/node-nestjs
+2026-11-30,ios,iOS,288,112,36,36,37,17,6,108000,470,https://sharpskill.dev/en/jobs/ios
+2026-11-30,go,Go,216,124,30,33,62,9,7,114000,,https://sharpskill.dev/en/jobs/go
+2026-11-30,angular,Angular,184,104,23,28,30,41,29,84000,440,https://sharpskill.dev/en/jobs/angular
+2026-11-30,ruby-on-rails,Ruby on Rails,108,73,21,16,72,23,5,130000,,https://sharpskill.dev/en/jobs/ruby-on-rails
+2026-11-30,react-native,React Native,101,67,23,18,72,15,9,85000,,https://sharpskill.dev/en/jobs/react-native
+2026-11-30,vue-nuxt,Vue.js / Nuxt.js,85,63,21,9,42,36,22,87000,445,https://sharpskill.dev/en/jobs/vue-nuxt
+2026-11-30,rust,Rust,80,46,17,8,54,18,4,126000,,https://sharpskill.dev/en/jobs/rust
+2026-11-30,laravel,Laravel,76,50,18,8,70,14,8,67000,,https://sharpskill.dev/en/jobs/laravel
+2026-11-30,symfony,Symfony,63,42,12,7,40,29,14,57000,,https://sharpskill.dev/en/jobs/symfony
+2026-11-30,flutter,Flutter,46,30,11,8,63,13,11,,,https://sharpskill.dev/en/jobs/flutter
