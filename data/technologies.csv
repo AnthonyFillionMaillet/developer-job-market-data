@@ -1,21 +1,22 @@
 date,technology,technology_name,open_jobs,companies,countries,new_jobs_7d,remote_pct,with_salary_pct,freelance_pct,salary_median_eur,day_rate_median_eur,url
-2026-11-30,devops,DevOps,4549,1822,69,676,55,24,8,123000,475,https://sharpskill.dev/en/jobs/devops
-2026-11-30,data-science,Data Science & ML,3557,1292,65,423,45,23,5,159000,500,https://sharpskill.dev/en/jobs/data-science
-2026-11-30,data-engineering,Data Engineering,2162,1034,56,344,50,27,10,120000,475,https://sharpskill.dev/en/jobs/data-engineering
-2026-11-30,data-analytics,Data Analytics,1700,982,62,288,62,31,9,106000,465,https://sharpskill.dev/en/jobs/data-analytics
-2026-11-30,dotnet,.NET,816,455,40,149,57,26,16,89000,515,https://sharpskill.dev/en/jobs/dotnet
-2026-11-30,spring-boot,Spring Boot,753,376,50,109,46,22,15,90000,445,https://sharpskill.dev/en/jobs/spring-boot
-2026-11-30,react-next,React / Next.js,489,310,42,75,63,21,14,96000,460,https://sharpskill.dev/en/jobs/react-next
-2026-11-30,django,Django,370,229,28,41,53,17,12,88000,425,https://sharpskill.dev/en/jobs/django
-2026-11-30,android,Android,342,148,38,76,57,20,8,113000,450,https://sharpskill.dev/en/jobs/android
-2026-11-30,node-nestjs,Node.js / NestJS,294,197,35,42,67,17,15,81000,450,https://sharpskill.dev/en/jobs/node-nestjs
-2026-11-30,ios,iOS,288,112,36,36,37,17,6,108000,470,https://sharpskill.dev/en/jobs/ios
-2026-11-30,go,Go,216,124,30,33,62,9,7,114000,,https://sharpskill.dev/en/jobs/go
-2026-11-30,angular,Angular,184,104,23,28,30,41,29,84000,440,https://sharpskill.dev/en/jobs/angular
-2026-11-30,ruby-on-rails,Ruby on Rails,108,73,21,16,72,23,5,130000,,https://sharpskill.dev/en/jobs/ruby-on-rails
-2026-11-30,react-native,React Native,101,67,23,18,72,15,9,85000,,https://sharpskill.dev/en/jobs/react-native
-2026-11-30,vue-nuxt,Vue.js / Nuxt.js,85,63,21,9,42,36,22,87000,445,https://sharpskill.dev/en/jobs/vue-nuxt
-2026-11-30,rust,Rust,80,46,17,8,54,18,4,126000,,https://sharpskill.dev/en/jobs/rust
-2026-11-30,laravel,Laravel,76,50,18,8,70,14,8,67000,,https://sharpskill.dev/en/jobs/laravel
-2026-11-30,symfony,Symfony,63,42,12,7,40,29,14,57000,,https://sharpskill.dev/en/jobs/symfony
-2026-11-30,flutter,Flutter,46,30,11,8,63,13,11,,,https://sharpskill.dev/en/jobs/flutter
+2026-12-07,devops,DevOps,4615,1842,66,913,56,25,9,120000,475,https://sharpskill.dev/en/jobs/devops
+2026-12-07,data-science,Data Science & ML,2729,1000,58,457,44,23,6,169000,505,https://sharpskill.dev/en/jobs/data-science
+2026-12-07,data-engineering,Data Engineering,2133,1016,53,403,51,25,10,120000,465,https://sharpskill.dev/en/jobs/data-engineering
+2026-12-07,data-analytics,Data Analytics,1687,989,57,378,62,31,11,102000,475,https://sharpskill.dev/en/jobs/data-analytics
+2026-12-07,ai-engineering,AI Engineering,1086,542,54,236,50,19,7,147000,515,https://sharpskill.dev/en/jobs/ai-engineering
+2026-12-07,dotnet,.NET,837,489,43,194,57,29,19,90000,495,https://sharpskill.dev/en/jobs/dotnet
+2026-12-07,spring-boot,Spring Boot,748,391,50,137,47,23,16,92000,430,https://sharpskill.dev/en/jobs/spring-boot
+2026-12-07,react-next,React / Next.js,492,322,45,104,64,21,16,96000,450,https://sharpskill.dev/en/jobs/react-next
+2026-12-07,android,Android,390,142,55,99,65,31,7,85000,435,https://sharpskill.dev/en/jobs/android
+2026-12-07,django,Django,365,230,35,76,54,16,16,89000,450,https://sharpskill.dev/en/jobs/django
+2026-12-07,ios,iOS,304,122,38,48,41,16,6,104000,470,https://sharpskill.dev/en/jobs/ios
+2026-12-07,node-nestjs,Node.js / NestJS,257,173,31,37,67,15,14,82000,475,https://sharpskill.dev/en/jobs/node-nestjs
+2026-12-07,go,Go,209,120,29,36,65,8,7,104000,,https://sharpskill.dev/en/jobs/go
+2026-12-07,angular,Angular,186,119,24,48,32,36,25,87000,450,https://sharpskill.dev/en/jobs/angular
+2026-12-07,ruby-on-rails,Ruby on Rails,121,68,25,35,74,19,8,146000,,https://sharpskill.dev/en/jobs/ruby-on-rails
+2026-12-07,laravel,Laravel,113,51,39,52,79,8,7,67000,,https://sharpskill.dev/en/jobs/laravel
+2026-12-07,react-native,React Native,100,68,19,25,74,17,7,91000,,https://sharpskill.dev/en/jobs/react-native
+2026-12-07,rust,Rust,88,56,19,19,59,17,13,126000,,https://sharpskill.dev/en/jobs/rust
+2026-12-07,vue-nuxt,Vue.js / Nuxt.js,87,57,24,23,55,29,24,87000,455,https://sharpskill.dev/en/jobs/vue-nuxt
+2026-12-07,symfony,Symfony,81,55,14,26,37,30,28,78000,490,https://sharpskill.dev/en/jobs/symfony
+2026-12-07,flutter,Flutter,42,28,11,6,60,17,10,,,https://sharpskill.dev/en/jobs/flutter

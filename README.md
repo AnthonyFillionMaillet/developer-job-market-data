@@ -2,7 +2,7 @@
 
 Live developer job postings by technology and by country: number of postings, companies hiring, remote share and published salaries. Aggregates only, never an individual posting.
 
-Figures as of 2026-11-30. A new release every week.
+Figures as of 2026-12-07. A new release every week.
 
 The same numbers, page by page: https://sharpskill.dev/en/jobs
 
@@ -12,20 +12,20 @@ Share of postings that state a salary, among those employers publish on their ow
 
 | Country | Postings in scope | State a salary |
 | --- | ---: | ---: |
-| United States | 1,525 | 35 % |
-| Canada | 151 | 21 % |
-| United Kingdom | 233 | 17 % |
-| Netherlands | 66 | 9 % |
-| Ireland | 53 | 8 % |
-| Germany | 136 | 7 % |
-| Spain | 73 | 7 % |
-| Portugal | 71 | 4 % |
-| France | 483 | 3 % |
-| Brazil | 147 | 2 % |
-| Israel | 53 | 2 % |
-| India | 378 | 1 % |
-| Romania | 83 | 1 % |
-| China | 67 | 0 % |
+| United States | 1,450 | 34 % |
+| United Kingdom | 244 | 16 % |
+| Canada | 148 | 16 % |
+| Spain | 84 | 8 % |
+| Portugal | 73 | 8 % |
+| Netherlands | 59 | 8 % |
+| Switzerland | 55 | 7 % |
+| Israel | 54 | 7 % |
+| Germany | 154 | 5 % |
+| France | 456 | 4 % |
+| Brazil | 137 | 2 % |
+| Romania | 96 | 2 % |
+| China | 64 | 2 % |
+| India | 374 | 1 % |
 | Singapore | 59 | 0 % |
 
 File: [data/pay_transparency.csv](data/pay_transparency.csv)
@@ -34,26 +34,27 @@ File: [data/pay_transparency.csv](data/pay_transparency.csv)
 
 | Technology | Live postings | Companies | Remote | Median salary (EUR per year) |
 | --- | ---: | ---: | ---: | ---: |
-| [DevOps](https://sharpskill.dev/en/jobs/devops) | 4,549 | 1,822 | 55 % | 123,000 |
-| [Data Science & ML](https://sharpskill.dev/en/jobs/data-science) | 3,557 | 1,292 | 45 % | 159,000 |
-| [Data Engineering](https://sharpskill.dev/en/jobs/data-engineering) | 2,162 | 1,034 | 50 % | 120,000 |
-| [Data Analytics](https://sharpskill.dev/en/jobs/data-analytics) | 1,700 | 982 | 62 % | 106,000 |
-| [.NET](https://sharpskill.dev/en/jobs/dotnet) | 816 | 455 | 57 % | 89,000 |
-| [Spring Boot](https://sharpskill.dev/en/jobs/spring-boot) | 753 | 376 | 46 % | 90,000 |
-| [React / Next.js](https://sharpskill.dev/en/jobs/react-next) | 489 | 310 | 63 % | 96,000 |
-| [Django](https://sharpskill.dev/en/jobs/django) | 370 | 229 | 53 % | 88,000 |
-| [Android](https://sharpskill.dev/en/jobs/android) | 342 | 148 | 57 % | 113,000 |
-| [Node.js / NestJS](https://sharpskill.dev/en/jobs/node-nestjs) | 294 | 197 | 67 % | 81,000 |
-| [iOS](https://sharpskill.dev/en/jobs/ios) | 288 | 112 | 37 % | 108,000 |
-| [Go](https://sharpskill.dev/en/jobs/go) | 216 | 124 | 62 % | 114,000 |
-| [Angular](https://sharpskill.dev/en/jobs/angular) | 184 | 104 | 30 % | 84,000 |
-| [Ruby on Rails](https://sharpskill.dev/en/jobs/ruby-on-rails) | 108 | 73 | 72 % | 130,000 |
-| [React Native](https://sharpskill.dev/en/jobs/react-native) | 101 | 67 | 72 % | 85,000 |
-| [Vue.js / Nuxt.js](https://sharpskill.dev/en/jobs/vue-nuxt) | 85 | 63 | 42 % | 87,000 |
-| [Rust](https://sharpskill.dev/en/jobs/rust) | 80 | 46 | 54 % | 126,000 |
-| [Laravel](https://sharpskill.dev/en/jobs/laravel) | 76 | 50 | 70 % | 67,000 |
-| [Symfony](https://sharpskill.dev/en/jobs/symfony) | 63 | 42 | 40 % | 57,000 |
-| [Flutter](https://sharpskill.dev/en/jobs/flutter) | 46 | 30 | 63 % |  |
+| [DevOps](https://sharpskill.dev/en/jobs/devops) | 4,615 | 1,842 | 56 % | 120,000 |
+| [Data Science & ML](https://sharpskill.dev/en/jobs/data-science) | 2,729 | 1,000 | 44 % | 169,000 |
+| [Data Engineering](https://sharpskill.dev/en/jobs/data-engineering) | 2,133 | 1,016 | 51 % | 120,000 |
+| [Data Analytics](https://sharpskill.dev/en/jobs/data-analytics) | 1,687 | 989 | 62 % | 102,000 |
+| [AI Engineering](https://sharpskill.dev/en/jobs/ai-engineering) | 1,086 | 542 | 50 % | 147,000 |
+| [.NET](https://sharpskill.dev/en/jobs/dotnet) | 837 | 489 | 57 % | 90,000 |
+| [Spring Boot](https://sharpskill.dev/en/jobs/spring-boot) | 748 | 391 | 47 % | 92,000 |
+| [React / Next.js](https://sharpskill.dev/en/jobs/react-next) | 492 | 322 | 64 % | 96,000 |
+| [Android](https://sharpskill.dev/en/jobs/android) | 390 | 142 | 65 % | 85,000 |
+| [Django](https://sharpskill.dev/en/jobs/django) | 365 | 230 | 54 % | 89,000 |
+| [iOS](https://sharpskill.dev/en/jobs/ios) | 304 | 122 | 41 % | 104,000 |
+| [Node.js / NestJS](https://sharpskill.dev/en/jobs/node-nestjs) | 257 | 173 | 67 % | 82,000 |
+| [Go](https://sharpskill.dev/en/jobs/go) | 209 | 120 | 65 % | 104,000 |
+| [Angular](https://sharpskill.dev/en/jobs/angular) | 186 | 119 | 32 % | 87,000 |
+| [Ruby on Rails](https://sharpskill.dev/en/jobs/ruby-on-rails) | 121 | 68 | 74 % | 146,000 |
+| [Laravel](https://sharpskill.dev/en/jobs/laravel) | 113 | 51 | 79 % | 67,000 |
+| [React Native](https://sharpskill.dev/en/jobs/react-native) | 100 | 68 | 74 % | 91,000 |
+| [Rust](https://sharpskill.dev/en/jobs/rust) | 88 | 56 | 59 % | 126,000 |
+| [Vue.js / Nuxt.js](https://sharpskill.dev/en/jobs/vue-nuxt) | 87 | 57 | 55 % | 87,000 |
+| [Symfony](https://sharpskill.dev/en/jobs/symfony) | 81 | 55 | 37 % | 78,000 |
+| [Flutter](https://sharpskill.dev/en/jobs/flutter) | 42 | 28 | 60 % |  |
 
 File: [data/technologies.csv](data/technologies.csv)
 
@@ -64,11 +65,11 @@ File: [data/technologies.csv](data/technologies.csv)
 | File | One row per | Rows |
 | --- | --- | --- |
 | [data/overview.csv](data/overview.csv) | release | 1 |
-| [data/technologies.csv](data/technologies.csv) | technology | 20 |
-| [data/technologies_by_country.csv](data/technologies_by_country.csv) | technology and country | 521 |
+| [data/technologies.csv](data/technologies.csv) | technology | 21 |
+| [data/technologies_by_country.csv](data/technologies_by_country.csv) | technology and country | 586 |
 | [data/countries.csv](data/countries.csv) | country | 36 |
-| [data/seniority.csv](data/seniority.csv) | seniority level, for a technology, a technology in a country, or a country | 1044 |
-| [data/cities.csv](data/cities.csv) | city, for a technology or for a country | 606 |
+| [data/seniority.csv](data/seniority.csv) | seniority level, for a technology, a technology in a country, or a country | 1083 |
+| [data/cities.csv](data/cities.csv) | city, for a technology or for a country | 613 |
 | [data/pay_transparency.csv](data/pay_transparency.csv) | country | 15 |
 
 ### overview.csv
@@ -185,14 +186,18 @@ Share of postings that state a salary, among those employers publish on their ow
 - Amounts are rounded as on the pages: to 1,000 euros per year and to 5 euros per day.
 - An empty cell means the figure is not published, most often because there are too few postings behind it.
 
+## Changes
+
+- 2026-12-04: AI Engineering is a new technology. Postings for roles that build applications on language models (AI engineer, LLM, generative AI, agents) are counted under AI Engineering from this date. They were counted under Data Science & ML before, which explains the drop in that series.
+
 ## Reuse
 
 Free to quote and republish, with a link to the source page ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
-Suggested credit: Source: SharpSkill, developer job market, 2026-11-30. https://sharpskill.dev/en/jobs
+Suggested credit: Source: SharpSkill, developer job market, 2026-12-07. https://sharpskill.dev/en/jobs
 
 ## Pages
 
-Technologies: [DevOps](https://sharpskill.dev/en/jobs/devops) · [Data Science & ML](https://sharpskill.dev/en/jobs/data-science) · [Data Engineering](https://sharpskill.dev/en/jobs/data-engineering) · [Data Analytics](https://sharpskill.dev/en/jobs/data-analytics) · [.NET](https://sharpskill.dev/en/jobs/dotnet) · [Spring Boot](https://sharpskill.dev/en/jobs/spring-boot) · [React / Next.js](https://sharpskill.dev/en/jobs/react-next) · [Django](https://sharpskill.dev/en/jobs/django) · [Android](https://sharpskill.dev/en/jobs/android) · [Node.js / NestJS](https://sharpskill.dev/en/jobs/node-nestjs) · [iOS](https://sharpskill.dev/en/jobs/ios) · [Go](https://sharpskill.dev/en/jobs/go) · [Angular](https://sharpskill.dev/en/jobs/angular) · [Ruby on Rails](https://sharpskill.dev/en/jobs/ruby-on-rails) · [React Native](https://sharpskill.dev/en/jobs/react-native) · [Vue.js / Nuxt.js](https://sharpskill.dev/en/jobs/vue-nuxt) · [Rust](https://sharpskill.dev/en/jobs/rust) · [Laravel](https://sharpskill.dev/en/jobs/laravel) · [Symfony](https://sharpskill.dev/en/jobs/symfony) · [Flutter](https://sharpskill.dev/en/jobs/flutter)
+Technologies: [DevOps](https://sharpskill.dev/en/jobs/devops) · [Data Science & ML](https://sharpskill.dev/en/jobs/data-science) · [Data Engineering](https://sharpskill.dev/en/jobs/data-engineering) · [Data Analytics](https://sharpskill.dev/en/jobs/data-analytics) · [AI Engineering](https://sharpskill.dev/en/jobs/ai-engineering) · [.NET](https://sharpskill.dev/en/jobs/dotnet) · [Spring Boot](https://sharpskill.dev/en/jobs/spring-boot) · [React / Next.js](https://sharpskill.dev/en/jobs/react-next) · [Android](https://sharpskill.dev/en/jobs/android) · [Django](https://sharpskill.dev/en/jobs/django) · [iOS](https://sharpskill.dev/en/jobs/ios) · [Node.js / NestJS](https://sharpskill.dev/en/jobs/node-nestjs) · [Go](https://sharpskill.dev/en/jobs/go) · [Angular](https://sharpskill.dev/en/jobs/angular) · [Ruby on Rails](https://sharpskill.dev/en/jobs/ruby-on-rails) · [Laravel](https://sharpskill.dev/en/jobs/laravel) · [React Native](https://sharpskill.dev/en/jobs/react-native) · [Rust](https://sharpskill.dev/en/jobs/rust) · [Vue.js / Nuxt.js](https://sharpskill.dev/en/jobs/vue-nuxt) · [Symfony](https://sharpskill.dev/en/jobs/symfony) · [Flutter](https://sharpskill.dev/en/jobs/flutter)
 
-Countries: [United States](https://sharpskill.dev/en/jobs/country/us) · [France](https://sharpskill.dev/en/jobs/country/fr) · [Ukraine](https://sharpskill.dev/en/jobs/country/ua) · [United Kingdom](https://sharpskill.dev/en/jobs/country/gb) · [Germany](https://sharpskill.dev/en/jobs/country/de) · [India](https://sharpskill.dev/en/jobs/country/in) · [Canada](https://sharpskill.dev/en/jobs/country/ca) · [Brazil](https://sharpskill.dev/en/jobs/country/br) · [Netherlands](https://sharpskill.dev/en/jobs/country/nl) · [Spain](https://sharpskill.dev/en/jobs/country/es) · [Switzerland](https://sharpskill.dev/en/jobs/country/ch) · [Poland](https://sharpskill.dev/en/jobs/country/pl) · [Mexico](https://sharpskill.dev/en/jobs/country/mx) · [Portugal](https://sharpskill.dev/en/jobs/country/pt) · [Romania](https://sharpskill.dev/en/jobs/country/ro) · [Philippines](https://sharpskill.dev/en/jobs/country/ph) · [Chile](https://sharpskill.dev/en/jobs/country/cl) · [Argentina](https://sharpskill.dev/en/jobs/country/ar) · [Singapore](https://sharpskill.dev/en/jobs/country/sg) · [Colombia](https://sharpskill.dev/en/jobs/country/co) · [Ireland](https://sharpskill.dev/en/jobs/country/ie) · [China](https://sharpskill.dev/en/jobs/country/cn) · [South Africa](https://sharpskill.dev/en/jobs/country/za) · [Israel](https://sharpskill.dev/en/jobs/country/il) · [Australia](https://sharpskill.dev/en/jobs/country/au) · [Vietnam](https://sharpskill.dev/en/jobs/country/vn) · [Belgium](https://sharpskill.dev/en/jobs/country/be) · [Bulgaria](https://sharpskill.dev/en/jobs/country/bg) · [Japan](https://sharpskill.dev/en/jobs/country/jp) · [Sweden](https://sharpskill.dev/en/jobs/country/se) · [Italy](https://sharpskill.dev/en/jobs/country/it) · [Pakistan](https://sharpskill.dev/en/jobs/country/pk) · [Morocco](https://sharpskill.dev/en/jobs/country/ma) · [Greece](https://sharpskill.dev/en/jobs/country/gr) · [Serbia](https://sharpskill.dev/en/jobs/country/rs) · [Czechia](https://sharpskill.dev/en/jobs/country/cz)
+Countries: [United States](https://sharpskill.dev/en/jobs/country/us) · [France](https://sharpskill.dev/en/jobs/country/fr) · [United Kingdom](https://sharpskill.dev/en/jobs/country/gb) · [Ukraine](https://sharpskill.dev/en/jobs/country/ua) · [Germany](https://sharpskill.dev/en/jobs/country/de) · [India](https://sharpskill.dev/en/jobs/country/in) · [Netherlands](https://sharpskill.dev/en/jobs/country/nl) · [Brazil](https://sharpskill.dev/en/jobs/country/br) · [Canada](https://sharpskill.dev/en/jobs/country/ca) · [Spain](https://sharpskill.dev/en/jobs/country/es) · [Switzerland](https://sharpskill.dev/en/jobs/country/ch) · [Poland](https://sharpskill.dev/en/jobs/country/pl) · [Mexico](https://sharpskill.dev/en/jobs/country/mx) · [Portugal](https://sharpskill.dev/en/jobs/country/pt) · [Romania](https://sharpskill.dev/en/jobs/country/ro) · [Philippines](https://sharpskill.dev/en/jobs/country/ph) · [Argentina](https://sharpskill.dev/en/jobs/country/ar) · [Chile](https://sharpskill.dev/en/jobs/country/cl) · [Singapore](https://sharpskill.dev/en/jobs/country/sg) · [Colombia](https://sharpskill.dev/en/jobs/country/co) · [China](https://sharpskill.dev/en/jobs/country/cn) · [Ireland](https://sharpskill.dev/en/jobs/country/ie) · [Australia](https://sharpskill.dev/en/jobs/country/au) · [Israel](https://sharpskill.dev/en/jobs/country/il) · [South Africa](https://sharpskill.dev/en/jobs/country/za) · [Vietnam](https://sharpskill.dev/en/jobs/country/vn) · [Italy](https://sharpskill.dev/en/jobs/country/it) · [Belgium](https://sharpskill.dev/en/jobs/country/be) · [Japan](https://sharpskill.dev/en/jobs/country/jp) · [Sweden](https://sharpskill.dev/en/jobs/country/se) · [Bulgaria](https://sharpskill.dev/en/jobs/country/bg) · [Morocco](https://sharpskill.dev/en/jobs/country/ma) · [Pakistan](https://sharpskill.dev/en/jobs/country/pk) · [Uruguay](https://sharpskill.dev/en/jobs/country/uy) · [Serbia](https://sharpskill.dev/en/jobs/country/rs) · [United Arab Emirates](https://sharpskill.dev/en/jobs/country/ae)

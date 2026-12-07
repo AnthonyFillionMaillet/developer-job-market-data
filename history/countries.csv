@@ -72,3 +72,39 @@ date,country_code,country,open_jobs,companies,new_jobs_7d,remote_pct,with_salary
 2026-11-30,GR,Greece,31,21,4,90,10,,EUR,,https://sharpskill.dev/en/jobs/country/gr
 2026-11-30,RS,Serbia,30,20,2,77,3,,EUR,,https://sharpskill.dev/en/jobs/country/rs
 2026-11-30,CZ,Czechia,30,18,10,63,13,,CZK,,https://sharpskill.dev/en/jobs/country/cz
+2026-12-07,US,United States,4305,1634,836,73,49,149000,USD,161000,https://sharpskill.dev/en/jobs/country/us
+2026-12-07,FR,France,2187,441,512,8,42,90000,EUR,90000,https://sharpskill.dev/en/jobs/country/fr
+2026-12-07,GB,United Kingdom,1636,608,228,36,16,102000,GBP,84800,https://sharpskill.dev/en/jobs/country/gb
+2026-12-07,UA,Ukraine,1508,332,128,48,4,34000,UAH,1547000,https://sharpskill.dev/en/jobs/country/ua
+2026-12-07,DE,Germany,1012,492,151,36,9,83000,EUR,83000,https://sharpskill.dev/en/jobs/country/de
+2026-12-07,IN,India,763,249,146,57,3,23000,INR,2350000,https://sharpskill.dev/en/jobs/country/in
+2026-12-07,NL,Netherlands,456,163,159,24,9,80000,EUR,80000,https://sharpskill.dev/en/jobs/country/nl
+2026-12-07,BR,Brazil,447,205,197,89,2,88000,BRL,539000,https://sharpskill.dev/en/jobs/country/br
+2026-12-07,CA,Canada,376,187,93,76,30,100000,CAD,155000,https://sharpskill.dev/en/jobs/country/ca
+2026-12-07,ES,Spain,286,97,71,87,17,50000,EUR,50000,https://sharpskill.dev/en/jobs/country/es
+2026-12-07,CH,Switzerland,246,85,56,31,6,95000,CHF,87600,https://sharpskill.dev/en/jobs/country/ch
+2026-12-07,PL,Poland,198,102,42,87,8,54000,PLN,241000,https://sharpskill.dev/en/jobs/country/pl
+2026-12-07,MX,Mexico,191,94,51,94,5,85000,MXN,1818000,https://sharpskill.dev/en/jobs/country/mx
+2026-12-07,PT,Portugal,167,60,35,68,12,59000,EUR,59000,https://sharpskill.dev/en/jobs/country/pt
+2026-12-07,RO,Romania,138,46,36,40,4,,RON,,https://sharpskill.dev/en/jobs/country/ro
+2026-12-07,PH,Philippines,131,72,30,98,2,,EUR,,https://sharpskill.dev/en/jobs/country/ph
+2026-12-07,AR,Argentina,111,55,28,75,3,,ARS,,https://sharpskill.dev/en/jobs/country/ar
+2026-12-07,CL,Chile,100,44,15,28,23,27000,CLP,27294000,https://sharpskill.dev/en/jobs/country/cl
+2026-12-07,SG,Singapore,96,36,13,43,0,,SGD,,https://sharpskill.dev/en/jobs/country/sg
+2026-12-07,CO,Colombia,94,52,27,87,3,,COP,,https://sharpskill.dev/en/jobs/country/co
+2026-12-07,CN,China,75,15,8,15,1,,EUR,,https://sharpskill.dev/en/jobs/country/cn
+2026-12-07,IE,Ireland,73,26,22,68,8,,EUR,,https://sharpskill.dev/en/jobs/country/ie
+2026-12-07,AU,Australia,69,38,18,58,4,,AUD,,https://sharpskill.dev/en/jobs/country/au
+2026-12-07,IL,Israel,67,17,12,33,6,,ILS,,https://sharpskill.dev/en/jobs/country/il
+2026-12-07,ZA,South Africa,66,26,14,100,9,,ZAR,,https://sharpskill.dev/en/jobs/country/za
+2026-12-07,VN,Vietnam,61,25,15,75,2,,VND,,https://sharpskill.dev/en/jobs/country/vn
+2026-12-07,IT,Italy,53,29,20,92,45,51000,EUR,51000,https://sharpskill.dev/en/jobs/country/it
+2026-12-07,BE,Belgium,50,24,14,58,30,104000,EUR,104000,https://sharpskill.dev/en/jobs/country/be
+2026-12-07,JP,Japan,47,23,8,49,0,,JPY,,https://sharpskill.dev/en/jobs/country/jp
+2026-12-07,SE,Sweden,44,32,15,82,14,,SEK,,https://sharpskill.dev/en/jobs/country/se
+2026-12-07,BG,Bulgaria,43,16,4,93,2,,EUR,,https://sharpskill.dev/en/jobs/country/bg
+2026-12-07,MA,Morocco,42,11,10,24,2,,EUR,,https://sharpskill.dev/en/jobs/country/ma
+2026-12-07,PK,Pakistan,33,14,4,97,0,,EUR,,https://sharpskill.dev/en/jobs/country/pk
+2026-12-07,UY,Uruguay,32,24,9,88,13,,EUR,,https://sharpskill.dev/en/jobs/country/uy
+2026-12-07,RS,Serbia,32,19,8,78,3,,EUR,,https://sharpskill.dev/en/jobs/country/rs
+2026-12-07,AE,United Arab Emirates,30,18,12,83,7,,EUR,,https://sharpskill.dev/en/jobs/country/ae
