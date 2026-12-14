@@ -1640,3 +1640,581 @@ date,technology,technology_name,country_code,country,open_jobs,salary_median_eur
 2026-12-07,flutter,Flutter,PT,Portugal,1,,,,false,,,,,,,,
 2026-12-07,flutter,Flutter,US,United States,1,,,,false,,,,,,,,
 2026-12-07,flutter,Flutter,UY,Uruguay,1,,,,false,,,,,,,,
+2026-12-14,devops,DevOps,US,United States,1181,147000,121000,180000,true,622,210,80,50,,USD,159000,https://sharpskill.dev/en/jobs/devops/us
+2026-12-14,devops,DevOps,FR,France,551,93000,60000,108000,true,233,106,9,43,475,EUR,93000,https://sharpskill.dev/en/jobs/devops/fr
+2026-12-14,devops,DevOps,GB,United Kingdom,491,102000,84000,126000,true,257,70,37,14,,GBP,85100,https://sharpskill.dev/en/jobs/devops/gb
+2026-12-14,devops,DevOps,UA,Ukraine,303,,,,true,68,31,42,3,,UAH,,https://sharpskill.dev/en/jobs/devops/ua
+2026-12-14,devops,DevOps,DE,Germany,302,88000,70000,115000,true,215,40,43,13,,EUR,88000,https://sharpskill.dev/en/jobs/devops/de
+2026-12-14,devops,DevOps,IN,India,197,,,,true,102,42,60,1,,INR,,https://sharpskill.dev/en/jobs/devops/in
+2026-12-14,devops,DevOps,BR,Brazil,133,,,,true,91,38,92,1,,BRL,,https://sharpskill.dev/en/jobs/devops/br
+2026-12-14,devops,DevOps,NL,Netherlands,129,81000,51000,90000,true,65,15,22,7,,EUR,81000,https://sharpskill.dev/en/jobs/devops/nl
+2026-12-14,devops,DevOps,CA,Canada,121,99000,79000,124000,true,75,27,74,33,,CAD,153000,https://sharpskill.dev/en/jobs/devops/ca
+2026-12-14,devops,DevOps,ES,Spain,81,43000,40000,50000,true,45,23,93,19,,EUR,43000,https://sharpskill.dev/en/jobs/devops/es
+2026-12-14,devops,DevOps,CH,Switzerland,77,,,,true,42,21,27,6,,CHF,,https://sharpskill.dev/en/jobs/devops/ch
+2026-12-14,devops,DevOps,PL,Poland,62,,,,true,43,9,90,10,,PLN,,https://sharpskill.dev/en/jobs/devops/pl
+2026-12-14,devops,DevOps,MX,Mexico,49,,,,true,33,14,96,6,,MXN,,https://sharpskill.dev/en/jobs/devops/mx
+2026-12-14,devops,DevOps,AU,Australia,44,,,,true,26,11,50,5,,AUD,,https://sharpskill.dev/en/jobs/devops/au
+2026-12-14,devops,DevOps,PH,Philippines,41,,,,true,29,5,100,2,,EUR,,https://sharpskill.dev/en/jobs/devops/ph
+2026-12-14,devops,DevOps,PT,Portugal,34,,,,true,27,7,74,9,,EUR,,https://sharpskill.dev/en/jobs/devops/pt
+2026-12-14,devops,DevOps,IE,Ireland,30,,,,true,14,10,63,10,,EUR,,https://sharpskill.dev/en/jobs/devops/ie
+2026-12-14,devops,DevOps,AR,Argentina,28,,,,true,22,4,89,4,,ARS,,https://sharpskill.dev/en/jobs/devops/ar
+2026-12-14,devops,DevOps,CL,Chile,22,,,,true,17,10,45,18,,CLP,,https://sharpskill.dev/en/jobs/devops/cl
+2026-12-14,devops,DevOps,RO,Romania,22,,,,true,16,7,73,9,,RON,,https://sharpskill.dev/en/jobs/devops/ro
+2026-12-14,devops,DevOps,SG,Singapore,22,,,,true,17,3,64,0,,SGD,,https://sharpskill.dev/en/jobs/devops/sg
+2026-12-14,devops,DevOps,IT,Italy,21,48000,,,true,16,5,90,52,,EUR,48000,https://sharpskill.dev/en/jobs/devops/it
+2026-12-14,devops,DevOps,VN,Vietnam,19,,,,true,12,6,63,0,,VND,,https://sharpskill.dev/en/jobs/devops/vn
+2026-12-14,devops,DevOps,ZA,South Africa,19,,,,true,12,6,100,5,,ZAR,,https://sharpskill.dev/en/jobs/devops/za
+2026-12-14,devops,DevOps,CN,China,16,,,,true,5,2,19,0,,EUR,,https://sharpskill.dev/en/jobs/devops/cn
+2026-12-14,devops,DevOps,CO,Colombia,15,,,,true,15,5,93,7,,COP,,https://sharpskill.dev/en/jobs/devops/co
+2026-12-14,devops,DevOps,IL,Israel,15,,,,true,7,2,33,7,,ILS,,https://sharpskill.dev/en/jobs/devops/il
+2026-12-14,devops,DevOps,SE,Sweden,15,,,,true,14,5,80,7,,SEK,,https://sharpskill.dev/en/jobs/devops/se
+2026-12-14,devops,DevOps,PK,Pakistan,14,,,,true,10,3,100,0,,EUR,,https://sharpskill.dev/en/jobs/devops/pk
+2026-12-14,devops,DevOps,BG,Bulgaria,12,,,,true,8,1,100,0,,EUR,,https://sharpskill.dev/en/jobs/devops/bg
+2026-12-14,devops,DevOps,MA,Morocco,11,,,,true,5,0,27,0,,EUR,,https://sharpskill.dev/en/jobs/devops/ma
+2026-12-14,devops,DevOps,HU,Hungary,10,,,,true,9,4,70,30,,HUF,,https://sharpskill.dev/en/jobs/devops/hu
+2026-12-14,devops,DevOps,JP,Japan,10,,,,true,8,0,70,0,,JPY,,https://sharpskill.dev/en/jobs/devops/jp
+2026-12-14,devops,DevOps,AE,United Arab Emirates,8,,,,false,,,,,,,,
+2026-12-14,devops,DevOps,BE,Belgium,8,,,,false,,,,,,,,
+2026-12-14,devops,DevOps,MY,Malaysia,7,,,,false,,,,,,,,
+2026-12-14,devops,DevOps,RS,Serbia,7,,,,false,,,,,,,,
+2026-12-14,devops,DevOps,UY,Uruguay,5,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,US,United States,980,183000,149000,218000,true,386,166,61,47,,USD,198000,https://sharpskill.dev/en/jobs/data-science/us
+2026-12-14,data-science,Data Science & ML,GB,United Kingdom,375,114000,96000,159000,true,186,32,29,12,,GBP,95300,https://sharpskill.dev/en/jobs/data-science/gb
+2026-12-14,data-science,Data Science & ML,FR,France,226,76000,52000,110000,true,106,49,9,19,525,EUR,76000,https://sharpskill.dev/en/jobs/data-science/fr
+2026-12-14,data-science,Data Science & ML,DE,Germany,191,108000,85000,138000,true,114,21,26,9,,EUR,108000,https://sharpskill.dev/en/jobs/data-science/de
+2026-12-14,data-science,Data Science & ML,IN,India,106,,,,true,52,27,44,3,,INR,,https://sharpskill.dev/en/jobs/data-science/in
+2026-12-14,data-science,Data Science & ML,UA,Ukraine,106,,,,true,20,11,35,2,,UAH,,https://sharpskill.dev/en/jobs/data-science/ua
+2026-12-14,data-science,Data Science & ML,NL,Netherlands,77,,,,true,45,10,18,5,,EUR,,https://sharpskill.dev/en/jobs/data-science/nl
+2026-12-14,data-science,Data Science & ML,CH,Switzerland,74,,,,true,38,11,18,0,,CHF,,https://sharpskill.dev/en/jobs/data-science/ch
+2026-12-14,data-science,Data Science & ML,CA,Canada,70,107000,88000,137000,true,51,11,67,26,,CAD,166000,https://sharpskill.dev/en/jobs/data-science/ca
+2026-12-14,data-science,Data Science & ML,BR,Brazil,56,,,,true,37,14,73,7,,BRL,,https://sharpskill.dev/en/jobs/data-science/br
+2026-12-14,data-science,Data Science & ML,ES,Spain,31,,,,true,16,10,68,13,,EUR,,https://sharpskill.dev/en/jobs/data-science/es
+2026-12-14,data-science,Data Science & ML,RO,Romania,22,,,,true,9,6,41,9,,RON,,https://sharpskill.dev/en/jobs/data-science/ro
+2026-12-14,data-science,Data Science & ML,IL,Israel,21,,,,true,10,2,19,0,,ILS,,https://sharpskill.dev/en/jobs/data-science/il
+2026-12-14,data-science,Data Science & ML,CN,China,20,,,,true,4,4,5,0,,EUR,,https://sharpskill.dev/en/jobs/data-science/cn
+2026-12-14,data-science,Data Science & ML,MX,Mexico,20,,,,true,13,4,90,5,,MXN,,https://sharpskill.dev/en/jobs/data-science/mx
+2026-12-14,data-science,Data Science & ML,PT,Portugal,18,,,,true,12,5,61,11,,EUR,,https://sharpskill.dev/en/jobs/data-science/pt
+2026-12-14,data-science,Data Science & ML,PL,Poland,17,,,,true,12,7,94,6,,PLN,,https://sharpskill.dev/en/jobs/data-science/pl
+2026-12-14,data-science,Data Science & ML,AR,Argentina,16,,,,true,10,1,50,0,,ARS,,https://sharpskill.dev/en/jobs/data-science/ar
+2026-12-14,data-science,Data Science & ML,SG,Singapore,16,,,,true,9,1,19,0,,SGD,,https://sharpskill.dev/en/jobs/data-science/sg
+2026-12-14,data-science,Data Science & ML,IE,Ireland,14,,,,true,6,5,57,0,,EUR,,https://sharpskill.dev/en/jobs/data-science/ie
+2026-12-14,data-science,Data Science & ML,VN,Vietnam,11,,,,true,8,2,82,0,,VND,,https://sharpskill.dev/en/jobs/data-science/vn
+2026-12-14,data-science,Data Science & ML,CO,Colombia,9,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,AU,Australia,7,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,PH,Philippines,7,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,SE,Sweden,7,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,ZA,South Africa,7,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,AE,United Arab Emirates,6,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,CL,Chile,6,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,MA,Morocco,6,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,MY,Malaysia,6,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,PK,Pakistan,6,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,BE,Belgium,5,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,IT,Italy,5,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,JP,Japan,5,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,UY,Uruguay,5,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,RS,Serbia,4,,,,false,,,,,,,,
+2026-12-14,data-science,Data Science & ML,BG,Bulgaria,3,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,US,United States,607,142000,119000,174000,true,369,113,76,55,,USD,154000,https://sharpskill.dev/en/jobs/data-engineering/us
+2026-12-14,data-engineering,Data Engineering,FR,France,291,81000,53000,105000,true,123,60,5,44,475,EUR,81000,https://sharpskill.dev/en/jobs/data-engineering/fr
+2026-12-14,data-engineering,Data Engineering,GB,United Kingdom,195,117000,77000,133000,true,127,23,29,8,,GBP,97700,https://sharpskill.dev/en/jobs/data-engineering/gb
+2026-12-14,data-engineering,Data Engineering,UA,Ukraine,138,,,,true,43,13,51,4,,UAH,,https://sharpskill.dev/en/jobs/data-engineering/ua
+2026-12-14,data-engineering,Data Engineering,IN,India,124,,,,true,56,26,54,2,,INR,,https://sharpskill.dev/en/jobs/data-engineering/in
+2026-12-14,data-engineering,Data Engineering,DE,Germany,112,80000,70000,85000,true,82,14,34,7,,EUR,80000,https://sharpskill.dev/en/jobs/data-engineering/de
+2026-12-14,data-engineering,Data Engineering,NL,Netherlands,81,,,,true,43,10,17,5,,EUR,,https://sharpskill.dev/en/jobs/data-engineering/nl
+2026-12-14,data-engineering,Data Engineering,BR,Brazil,60,,,,true,42,18,90,3,,BRL,,https://sharpskill.dev/en/jobs/data-engineering/br
+2026-12-14,data-engineering,Data Engineering,CA,Canada,60,95000,81000,119000,true,37,22,73,27,,CAD,148000,https://sharpskill.dev/en/jobs/data-engineering/ca
+2026-12-14,data-engineering,Data Engineering,ES,Spain,47,50000,47000,74000,true,32,13,87,26,,EUR,50000,https://sharpskill.dev/en/jobs/data-engineering/es
+2026-12-14,data-engineering,Data Engineering,MX,Mexico,36,,,,true,27,7,92,3,,MXN,,https://sharpskill.dev/en/jobs/data-engineering/mx
+2026-12-14,data-engineering,Data Engineering,CH,Switzerland,30,,,,true,18,7,23,13,,CHF,,https://sharpskill.dev/en/jobs/data-engineering/ch
+2026-12-14,data-engineering,Data Engineering,PL,Poland,27,,,,true,19,8,89,7,,PLN,,https://sharpskill.dev/en/jobs/data-engineering/pl
+2026-12-14,data-engineering,Data Engineering,RO,Romania,20,,,,true,12,1,40,0,,RON,,https://sharpskill.dev/en/jobs/data-engineering/ro
+2026-12-14,data-engineering,Data Engineering,AR,Argentina,19,,,,true,13,3,58,0,,ARS,,https://sharpskill.dev/en/jobs/data-engineering/ar
+2026-12-14,data-engineering,Data Engineering,CO,Colombia,17,,,,true,15,2,100,6,,COP,,https://sharpskill.dev/en/jobs/data-engineering/co
+2026-12-14,data-engineering,Data Engineering,CL,Chile,15,,,,true,11,3,53,20,,CLP,,https://sharpskill.dev/en/jobs/data-engineering/cl
+2026-12-14,data-engineering,Data Engineering,PT,Portugal,15,,,,true,11,2,67,0,,EUR,,https://sharpskill.dev/en/jobs/data-engineering/pt
+2026-12-14,data-engineering,Data Engineering,PH,Philippines,14,,,,true,9,1,100,0,,EUR,,https://sharpskill.dev/en/jobs/data-engineering/ph
+2026-12-14,data-engineering,Data Engineering,SG,Singapore,11,,,,true,7,1,27,0,,SGD,,https://sharpskill.dev/en/jobs/data-engineering/sg
+2026-12-14,data-engineering,Data Engineering,CN,China,8,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,VN,Vietnam,8,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,IE,Ireland,7,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,JP,Japan,7,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,MA,Morocco,7,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,AU,Australia,5,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,BE,Belgium,5,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,RS,Serbia,5,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,UY,Uruguay,5,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,SE,Sweden,4,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,ZA,South Africa,4,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,PK,Pakistan,3,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,AE,United Arab Emirates,2,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,IL,Israel,2,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,IT,Italy,2,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,BG,Bulgaria,1,,,,false,,,,,,,,
+2026-12-14,data-engineering,Data Engineering,MY,Malaysia,1,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,US,United States,601,112000,91000,137000,true,434,112,90,56,,USD,121000,https://sharpskill.dev/en/jobs/data-analytics/us
+2026-12-14,data-analytics,Data Analytics,FR,France,174,98000,71000,105000,true,93,37,7,48,475,EUR,98000,https://sharpskill.dev/en/jobs/data-analytics/fr
+2026-12-14,data-analytics,Data Analytics,GB,United Kingdom,167,84000,66000,110000,true,115,19,34,25,,GBP,70500,https://sharpskill.dev/en/jobs/data-analytics/gb
+2026-12-14,data-analytics,Data Analytics,UA,Ukraine,136,,,,true,46,19,45,2,,UAH,,https://sharpskill.dev/en/jobs/data-analytics/ua
+2026-12-14,data-analytics,Data Analytics,IN,India,71,,,,true,44,11,61,6,,INR,,https://sharpskill.dev/en/jobs/data-analytics/in
+2026-12-14,data-analytics,Data Analytics,DE,Germany,62,,,,true,50,9,39,6,,EUR,,https://sharpskill.dev/en/jobs/data-analytics/de
+2026-12-14,data-analytics,Data Analytics,BR,Brazil,38,,,,true,35,8,87,0,,BRL,,https://sharpskill.dev/en/jobs/data-analytics/br
+2026-12-14,data-analytics,Data Analytics,NL,Netherlands,36,,,,true,31,4,25,8,,EUR,,https://sharpskill.dev/en/jobs/data-analytics/nl
+2026-12-14,data-analytics,Data Analytics,CA,Canada,34,64000,59000,86000,true,29,6,88,41,,CAD,99300,https://sharpskill.dev/en/jobs/data-analytics/ca
+2026-12-14,data-analytics,Data Analytics,PH,Philippines,32,,,,true,22,3,100,0,,EUR,,https://sharpskill.dev/en/jobs/data-analytics/ph
+2026-12-14,data-analytics,Data Analytics,ES,Spain,28,,,,true,18,3,79,0,,EUR,,https://sharpskill.dev/en/jobs/data-analytics/es
+2026-12-14,data-analytics,Data Analytics,MX,Mexico,16,,,,true,15,2,88,0,,MXN,,https://sharpskill.dev/en/jobs/data-analytics/mx
+2026-12-14,data-analytics,Data Analytics,PL,Poland,14,,,,true,14,4,93,7,,PLN,,https://sharpskill.dev/en/jobs/data-analytics/pl
+2026-12-14,data-analytics,Data Analytics,RO,Romania,14,,,,true,7,1,21,7,,RON,,https://sharpskill.dev/en/jobs/data-analytics/ro
+2026-12-14,data-analytics,Data Analytics,AR,Argentina,13,,,,true,8,6,46,0,,ARS,,https://sharpskill.dev/en/jobs/data-analytics/ar
+2026-12-14,data-analytics,Data Analytics,PT,Portugal,11,,,,true,9,0,55,0,,EUR,,https://sharpskill.dev/en/jobs/data-analytics/pt
+2026-12-14,data-analytics,Data Analytics,SG,Singapore,11,,,,true,9,2,36,0,,SGD,,https://sharpskill.dev/en/jobs/data-analytics/sg
+2026-12-14,data-analytics,Data Analytics,CO,Colombia,10,,,,true,9,2,100,0,,COP,,https://sharpskill.dev/en/jobs/data-analytics/co
+2026-12-14,data-analytics,Data Analytics,BE,Belgium,9,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,CH,Switzerland,7,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,MY,Malaysia,7,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,PK,Pakistan,7,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,ZA,South Africa,7,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,AE,United Arab Emirates,5,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,VN,Vietnam,5,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,AU,Australia,4,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,BG,Bulgaria,4,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,CL,Chile,4,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,CN,China,4,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,SE,Sweden,4,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,IT,Italy,3,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,MA,Morocco,3,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,RS,Serbia,3,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,IE,Ireland,2,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,IL,Israel,2,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,JP,Japan,2,,,,false,,,,,,,,
+2026-12-14,data-analytics,Data Analytics,UY,Uruguay,1,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,US,United States,242,177000,143000,215000,true,168,62,79,50,,USD,192000,https://sharpskill.dev/en/jobs/ai-engineering/us
+2026-12-14,ai-engineering,AI Engineering,FR,France,145,84000,68000,114000,true,68,41,13,21,500,EUR,84000,https://sharpskill.dev/en/jobs/ai-engineering/fr
+2026-12-14,ai-engineering,AI Engineering,GB,United Kingdom,142,130000,120000,156000,true,91,36,25,11,,GBP,109000,https://sharpskill.dev/en/jobs/ai-engineering/gb
+2026-12-14,ai-engineering,AI Engineering,DE,Germany,128,85000,74000,98000,true,90,22,41,13,,EUR,85000,https://sharpskill.dev/en/jobs/ai-engineering/de
+2026-12-14,ai-engineering,AI Engineering,UA,Ukraine,72,,,,true,14,10,40,4,,UAH,,https://sharpskill.dev/en/jobs/ai-engineering/ua
+2026-12-14,ai-engineering,AI Engineering,NL,Netherlands,56,72000,62000,100000,true,38,12,14,16,,EUR,72000,https://sharpskill.dev/en/jobs/ai-engineering/nl
+2026-12-14,ai-engineering,AI Engineering,IN,India,50,,,,true,37,10,68,2,,INR,,https://sharpskill.dev/en/jobs/ai-engineering/in
+2026-12-14,ai-engineering,AI Engineering,CH,Switzerland,31,,,,true,18,9,19,3,,CHF,,https://sharpskill.dev/en/jobs/ai-engineering/ch
+2026-12-14,ai-engineering,AI Engineering,BR,Brazil,26,,,,true,15,13,92,0,,BRL,,https://sharpskill.dev/en/jobs/ai-engineering/br
+2026-12-14,ai-engineering,AI Engineering,ES,Spain,26,,,,true,20,3,88,19,,EUR,,https://sharpskill.dev/en/jobs/ai-engineering/es
+2026-12-14,ai-engineering,AI Engineering,CA,Canada,24,102000,95000,143000,true,19,8,83,38,,CAD,159000,https://sharpskill.dev/en/jobs/ai-engineering/ca
+2026-12-14,ai-engineering,AI Engineering,SG,Singapore,23,,,,true,11,7,35,0,,SGD,,https://sharpskill.dev/en/jobs/ai-engineering/sg
+2026-12-14,ai-engineering,AI Engineering,PT,Portugal,16,,,,true,11,3,81,6,,EUR,,https://sharpskill.dev/en/jobs/ai-engineering/pt
+2026-12-14,ai-engineering,AI Engineering,RO,Romania,15,,,,true,6,2,27,0,,RON,,https://sharpskill.dev/en/jobs/ai-engineering/ro
+2026-12-14,ai-engineering,AI Engineering,AR,Argentina,13,,,,true,10,5,77,0,,ARS,,https://sharpskill.dev/en/jobs/ai-engineering/ar
+2026-12-14,ai-engineering,AI Engineering,MX,Mexico,12,,,,true,12,3,100,0,,MXN,,https://sharpskill.dev/en/jobs/ai-engineering/mx
+2026-12-14,ai-engineering,AI Engineering,PL,Poland,11,,,,true,9,4,91,18,,PLN,,https://sharpskill.dev/en/jobs/ai-engineering/pl
+2026-12-14,ai-engineering,AI Engineering,PH,Philippines,10,,,,true,10,2,100,0,,EUR,,https://sharpskill.dev/en/jobs/ai-engineering/ph
+2026-12-14,ai-engineering,AI Engineering,AU,Australia,7,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,IE,Ireland,7,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,JP,Japan,6,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,SE,Sweden,6,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,MA,Morocco,5,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,VN,Vietnam,5,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,CN,China,4,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,CL,Chile,3,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,CO,Colombia,3,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,IT,Italy,3,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,BE,Belgium,2,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,IL,Israel,2,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,ZA,South Africa,2,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,AE,United Arab Emirates,1,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,MY,Malaysia,1,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,PK,Pakistan,1,,,,false,,,,,,,,
+2026-12-14,ai-engineering,AI Engineering,UY,Uruguay,1,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,FR,France,173,81000,45000,106000,true,88,30,1,58,480,EUR,81000,https://sharpskill.dev/en/jobs/dotnet/fr
+2026-12-14,dotnet,.NET,UA,Ukraine,119,,,,true,44,7,52,4,,UAH,,https://sharpskill.dev/en/jobs/dotnet/ua
+2026-12-14,dotnet,.NET,US,United States,115,116000,98000,135000,true,108,28,97,56,,USD,126000,https://sharpskill.dev/en/jobs/dotnet/us
+2026-12-14,dotnet,.NET,BR,Brazil,60,,,,true,45,16,90,0,,BRL,,https://sharpskill.dev/en/jobs/dotnet/br
+2026-12-14,dotnet,.NET,GB,United Kingdom,51,75000,68000,81000,true,26,4,53,41,,GBP,62400,https://sharpskill.dev/en/jobs/dotnet/gb
+2026-12-14,dotnet,.NET,IN,India,38,,,,true,27,6,84,11,,INR,,https://sharpskill.dev/en/jobs/dotnet/in
+2026-12-14,dotnet,.NET,CA,Canada,27,,,,true,16,6,93,15,,CAD,,https://sharpskill.dev/en/jobs/dotnet/ca
+2026-12-14,dotnet,.NET,DE,Germany,23,,,,true,20,1,39,4,,EUR,,https://sharpskill.dev/en/jobs/dotnet/de
+2026-12-14,dotnet,.NET,NL,Netherlands,22,,,,true,18,1,23,23,,EUR,,https://sharpskill.dev/en/jobs/dotnet/nl
+2026-12-14,dotnet,.NET,MX,Mexico,21,,,,true,17,5,100,5,,MXN,,https://sharpskill.dev/en/jobs/dotnet/mx
+2026-12-14,dotnet,.NET,ES,Spain,14,,,,true,7,3,100,14,,EUR,,https://sharpskill.dev/en/jobs/dotnet/es
+2026-12-14,dotnet,.NET,PL,Poland,13,,,,true,10,0,77,23,,PLN,,https://sharpskill.dev/en/jobs/dotnet/pl
+2026-12-14,dotnet,.NET,CO,Colombia,11,,,,true,10,1,100,0,,COP,,https://sharpskill.dev/en/jobs/dotnet/co
+2026-12-14,dotnet,.NET,PT,Portugal,11,,,,true,7,2,64,18,,EUR,,https://sharpskill.dev/en/jobs/dotnet/pt
+2026-12-14,dotnet,.NET,AR,Argentina,8,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,CL,Chile,8,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,PH,Philippines,8,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,ZA,South Africa,7,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,AU,Australia,6,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,BE,Belgium,6,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,CH,Switzerland,6,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,UY,Uruguay,5,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,BG,Bulgaria,4,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,RO,Romania,4,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,MA,Morocco,3,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,VN,Vietnam,3,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,AE,United Arab Emirates,2,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,RS,Serbia,2,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,SE,Sweden,2,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,IE,Ireland,1,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,JP,Japan,1,,,,false,,,,,,,,
+2026-12-14,dotnet,.NET,MY,Malaysia,1,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,FR,France,150,76000,49000,96000,true,79,32,4,50,415,EUR,76000,https://sharpskill.dev/en/jobs/spring-boot/fr
+2026-12-14,spring-boot,Spring Boot,US,United States,127,136000,106000,162000,true,91,23,80,33,,USD,148000,https://sharpskill.dev/en/jobs/spring-boot/us
+2026-12-14,spring-boot,Spring Boot,UA,Ukraine,76,,,,true,25,4,43,3,,UAH,,https://sharpskill.dev/en/jobs/spring-boot/ua
+2026-12-14,spring-boot,Spring Boot,IN,India,48,,,,true,25,11,56,0,,INR,,https://sharpskill.dev/en/jobs/spring-boot/in
+2026-12-14,spring-boot,Spring Boot,GB,United Kingdom,47,118000,85000,148000,true,23,5,19,40,,GBP,98900,https://sharpskill.dev/en/jobs/spring-boot/gb
+2026-12-14,spring-boot,Spring Boot,DE,Germany,45,,,,true,32,3,40,7,,EUR,,https://sharpskill.dev/en/jobs/spring-boot/de
+2026-12-14,spring-boot,Spring Boot,BR,Brazil,32,,,,true,24,8,84,0,,BRL,,https://sharpskill.dev/en/jobs/spring-boot/br
+2026-12-14,spring-boot,Spring Boot,ES,Spain,23,,,,true,11,4,100,9,,EUR,,https://sharpskill.dev/en/jobs/spring-boot/es
+2026-12-14,spring-boot,Spring Boot,CL,Chile,17,,,,true,11,2,12,18,,CLP,,https://sharpskill.dev/en/jobs/spring-boot/cl
+2026-12-14,spring-boot,Spring Boot,NL,Netherlands,14,,,,true,9,0,43,0,,EUR,,https://sharpskill.dev/en/jobs/spring-boot/nl
+2026-12-14,spring-boot,Spring Boot,PL,Poland,13,,,,true,12,2,77,15,,PLN,,https://sharpskill.dev/en/jobs/spring-boot/pl
+2026-12-14,spring-boot,Spring Boot,CA,Canada,12,,,,true,10,4,100,42,,CAD,,https://sharpskill.dev/en/jobs/spring-boot/ca
+2026-12-14,spring-boot,Spring Boot,PT,Portugal,9,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,CH,Switzerland,8,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,AR,Argentina,6,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,MX,Mexico,6,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,BE,Belgium,5,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,MA,Morocco,5,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,VN,Vietnam,5,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,GR,Greece,4,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,CO,Colombia,3,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,RO,Romania,3,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,SG,Singapore,3,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,BG,Bulgaria,2,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,MY,Malaysia,2,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,PH,Philippines,2,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,AE,United Arab Emirates,1,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,CN,China,1,,,,false,,,,,,,,
+2026-12-14,spring-boot,Spring Boot,RS,Serbia,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,US,United States,84,147000,111000,160000,true,62,11,93,38,,USD,159000,https://sharpskill.dev/en/jobs/react-next/us
+2026-12-14,react-next,React / Next.js,UA,Ukraine,74,,,,true,19,6,42,5,,UAH,,https://sharpskill.dev/en/jobs/react-next/ua
+2026-12-14,react-next,React / Next.js,FR,France,66,97000,77000,109000,true,50,21,6,58,450,EUR,97000,https://sharpskill.dev/en/jobs/react-next/fr
+2026-12-14,react-next,React / Next.js,IN,India,30,,,,true,22,7,70,0,,INR,,https://sharpskill.dev/en/jobs/react-next/in
+2026-12-14,react-next,React / Next.js,GB,United Kingdom,26,,,,true,25,3,58,12,,GBP,,https://sharpskill.dev/en/jobs/react-next/gb
+2026-12-14,react-next,React / Next.js,BR,Brazil,24,,,,true,18,7,100,0,,BRL,,https://sharpskill.dev/en/jobs/react-next/br
+2026-12-14,react-next,React / Next.js,DE,Germany,18,,,,true,15,1,28,11,,EUR,,https://sharpskill.dev/en/jobs/react-next/de
+2026-12-14,react-next,React / Next.js,CL,Chile,12,,,,true,7,1,0,42,,CLP,,https://sharpskill.dev/en/jobs/react-next/cl
+2026-12-14,react-next,React / Next.js,MX,Mexico,12,,,,true,8,0,100,0,,MXN,,https://sharpskill.dev/en/jobs/react-next/mx
+2026-12-14,react-next,React / Next.js,CA,Canada,11,,,,true,9,0,73,45,,CAD,,https://sharpskill.dev/en/jobs/react-next/ca
+2026-12-14,react-next,React / Next.js,PL,Poland,9,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,NL,Netherlands,7,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,AR,Argentina,6,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,ES,Spain,6,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,PH,Philippines,6,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,PT,Portugal,6,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,RO,Romania,6,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,CO,Colombia,4,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,SG,Singapore,4,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,BG,Bulgaria,3,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,CH,Switzerland,3,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,EG,Egypt,3,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,BE,Belgium,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,MY,Malaysia,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,PK,Pakistan,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,RS,Serbia,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,UY,Uruguay,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,VN,Vietnam,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,ZA,South Africa,2,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,AU,Australia,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,CN,China,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,IE,Ireland,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,IL,Israel,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,IT,Italy,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,JP,Japan,1,,,,false,,,,,,,,
+2026-12-14,react-next,React / Next.js,SE,Sweden,1,,,,false,,,,,,,,
+2026-12-14,android,Android,US,United States,78,157000,155000,197000,true,42,16,67,71,,USD,170000,https://sharpskill.dev/en/jobs/android/us
+2026-12-14,android,Android,GB,United Kingdom,47,,,,true,27,7,38,4,,GBP,,https://sharpskill.dev/en/jobs/android/gb
+2026-12-14,android,Android,UA,Ukraine,36,,,,true,17,5,58,6,,UAH,,https://sharpskill.dev/en/jobs/android/ua
+2026-12-14,android,Android,DE,Germany,30,,,,true,18,5,47,3,,EUR,,https://sharpskill.dev/en/jobs/android/de
+2026-12-14,android,Android,FR,France,23,76000,54000,91000,true,21,6,22,48,,EUR,76000,https://sharpskill.dev/en/jobs/android/fr
+2026-12-14,android,Android,IN,India,20,,,,true,9,2,35,5,,INR,,https://sharpskill.dev/en/jobs/android/in
+2026-12-14,android,Android,BR,Brazil,15,,,,true,11,9,87,7,,BRL,,https://sharpskill.dev/en/jobs/android/br
+2026-12-14,android,Android,NL,Netherlands,13,,,,true,6,1,85,15,,EUR,,https://sharpskill.dev/en/jobs/android/nl
+2026-12-14,android,Android,ES,Spain,10,,,,true,7,1,80,30,,EUR,,https://sharpskill.dev/en/jobs/android/es
+2026-12-14,android,Android,AT,Austria,7,,,,false,,,,,,,,
+2026-12-14,android,Android,AU,Australia,7,,,,false,,,,,,,,
+2026-12-14,android,Android,PT,Portugal,7,,,,false,,,,,,,,
+2026-12-14,android,Android,VN,Vietnam,7,,,,false,,,,,,,,
+2026-12-14,android,Android,CA,Canada,6,,,,false,,,,,,,,
+2026-12-14,android,Android,PL,Poland,6,,,,false,,,,,,,,
+2026-12-14,android,Android,SG,Singapore,6,,,,false,,,,,,,,
+2026-12-14,android,Android,CH,Switzerland,5,,,,false,,,,,,,,
+2026-12-14,android,Android,CN,China,5,,,,false,,,,,,,,
+2026-12-14,android,Android,IE,Ireland,5,,,,false,,,,,,,,
+2026-12-14,android,Android,PH,Philippines,5,,,,false,,,,,,,,
+2026-12-14,android,Android,RO,Romania,4,,,,false,,,,,,,,
+2026-12-14,android,Android,SE,Sweden,4,,,,false,,,,,,,,
+2026-12-14,android,Android,CL,Chile,3,,,,false,,,,,,,,
+2026-12-14,android,Android,IT,Italy,3,,,,false,,,,,,,,
+2026-12-14,android,Android,UY,Uruguay,3,,,,false,,,,,,,,
+2026-12-14,android,Android,AR,Argentina,2,,,,false,,,,,,,,
+2026-12-14,android,Android,JP,Japan,2,,,,false,,,,,,,,
+2026-12-14,android,Android,AE,United Arab Emirates,1,,,,false,,,,,,,,
+2026-12-14,android,Android,BE,Belgium,1,,,,false,,,,,,,,
+2026-12-14,android,Android,IL,Israel,1,,,,false,,,,,,,,
+2026-12-14,android,Android,MX,Mexico,1,,,,false,,,,,,,,
+2026-12-14,android,Android,MY,Malaysia,1,,,,false,,,,,,,,
+2026-12-14,android,Android,ZA,South Africa,1,,,,false,,,,,,,,
+2026-12-14,django,Django,UA,Ukraine,95,,,,true,26,10,41,3,,UAH,,https://sharpskill.dev/en/jobs/django/ua
+2026-12-14,django,Django,FR,France,44,90000,51000,103000,true,29,8,11,41,450,EUR,90000,https://sharpskill.dev/en/jobs/django/fr
+2026-12-14,django,Django,US,United States,32,170000,139000,195000,true,32,8,91,34,,USD,184000,https://sharpskill.dev/en/jobs/django/us
+2026-12-14,django,Django,GB,United Kingdom,27,,,,true,22,3,33,19,,GBP,,https://sharpskill.dev/en/jobs/django/gb
+2026-12-14,django,Django,DE,Germany,16,,,,true,15,1,6,0,,EUR,,https://sharpskill.dev/en/jobs/django/de
+2026-12-14,django,Django,IN,India,16,,,,true,15,5,75,0,,INR,,https://sharpskill.dev/en/jobs/django/in
+2026-12-14,django,Django,PL,Poland,16,,,,true,11,3,81,0,,PLN,,https://sharpskill.dev/en/jobs/django/pl
+2026-12-14,django,Django,ES,Spain,12,,,,true,9,6,83,50,,EUR,,https://sharpskill.dev/en/jobs/django/es
+2026-12-14,django,Django,BR,Brazil,10,,,,true,9,4,100,0,,BRL,,https://sharpskill.dev/en/jobs/django/br
+2026-12-14,django,Django,NL,Netherlands,9,,,,false,,,,,,,,
+2026-12-14,django,Django,CL,Chile,6,,,,false,,,,,,,,
+2026-12-14,django,Django,CA,Canada,4,,,,false,,,,,,,,
+2026-12-14,django,Django,AR,Argentina,3,,,,false,,,,,,,,
+2026-12-14,django,Django,CO,Colombia,3,,,,false,,,,,,,,
+2026-12-14,django,Django,JP,Japan,3,,,,false,,,,,,,,
+2026-12-14,django,Django,MX,Mexico,3,,,,false,,,,,,,,
+2026-12-14,django,Django,VN,Vietnam,3,,,,false,,,,,,,,
+2026-12-14,django,Django,ZA,South Africa,3,,,,false,,,,,,,,
+2026-12-14,django,Django,BG,Bulgaria,2,,,,false,,,,,,,,
+2026-12-14,django,Django,CH,Switzerland,2,,,,false,,,,,,,,
+2026-12-14,django,Django,IE,Ireland,2,,,,false,,,,,,,,
+2026-12-14,django,Django,PH,Philippines,2,,,,false,,,,,,,,
+2026-12-14,django,Django,RO,Romania,2,,,,false,,,,,,,,
+2026-12-14,django,Django,RS,Serbia,2,,,,false,,,,,,,,
+2026-12-14,django,Django,UY,Uruguay,2,,,,false,,,,,,,,
+2026-12-14,django,Django,PT,Portugal,1,,,,false,,,,,,,,
+2026-12-14,django,Django,SE,Sweden,1,,,,false,,,,,,,,
+2026-12-14,ios,iOS,US,United States,111,186000,149000,212000,true,29,21,23,12,,USD,202000,https://sharpskill.dev/en/jobs/ios/us
+2026-12-14,ios,iOS,GB,United Kingdom,36,,,,true,27,3,36,8,,GBP,,https://sharpskill.dev/en/jobs/ios/gb
+2026-12-14,ios,iOS,UA,Ukraine,26,,,,true,7,6,73,4,,UAH,,https://sharpskill.dev/en/jobs/ios/ua
+2026-12-14,ios,iOS,FR,France,22,101000,87000,107000,true,17,4,9,41,,EUR,101000,https://sharpskill.dev/en/jobs/ios/fr
+2026-12-14,ios,iOS,DE,Germany,17,,,,true,14,2,47,12,,EUR,,https://sharpskill.dev/en/jobs/ios/de
+2026-12-14,ios,iOS,CA,Canada,11,,,,true,6,2,18,18,,CAD,,https://sharpskill.dev/en/jobs/ios/ca
+2026-12-14,ios,iOS,IN,India,8,,,,false,,,,,,,,
+2026-12-14,ios,iOS,NL,Netherlands,7,,,,false,,,,,,,,
+2026-12-14,ios,iOS,PT,Portugal,5,,,,false,,,,,,,,
+2026-12-14,ios,iOS,IE,Ireland,4,,,,false,,,,,,,,
+2026-12-14,ios,iOS,PH,Philippines,4,,,,false,,,,,,,,
+2026-12-14,ios,iOS,BE,Belgium,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,BR,Brazil,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,CL,Chile,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,ES,Spain,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,JP,Japan,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,SG,Singapore,3,,,,false,,,,,,,,
+2026-12-14,ios,iOS,BG,Bulgaria,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,HU,Hungary,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,IL,Israel,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,MX,Mexico,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,PK,Pakistan,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,SE,Sweden,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,VN,Vietnam,2,,,,false,,,,,,,,
+2026-12-14,ios,iOS,CH,Switzerland,1,,,,false,,,,,,,,
+2026-12-14,ios,iOS,CN,China,1,,,,false,,,,,,,,
+2026-12-14,ios,iOS,IT,Italy,1,,,,false,,,,,,,,
+2026-12-14,ios,iOS,RS,Serbia,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,UA,Ukraine,78,,,,true,24,4,55,8,,UAH,,https://sharpskill.dev/en/jobs/node-nestjs/ua
+2026-12-14,node-nestjs,Node.js / NestJS,US,United States,31,126000,116000,155000,true,30,9,97,39,,USD,137000,https://sharpskill.dev/en/jobs/node-nestjs/us
+2026-12-14,node-nestjs,Node.js / NestJS,FR,France,25,102000,82000,111000,true,22,5,4,64,475,EUR,102000,https://sharpskill.dev/en/jobs/node-nestjs/fr
+2026-12-14,node-nestjs,Node.js / NestJS,IN,India,14,,,,true,10,3,86,7,,INR,,https://sharpskill.dev/en/jobs/node-nestjs/in
+2026-12-14,node-nestjs,Node.js / NestJS,BR,Brazil,10,,,,true,7,3,100,10,,BRL,,https://sharpskill.dev/en/jobs/node-nestjs/br
+2026-12-14,node-nestjs,Node.js / NestJS,DE,Germany,10,,,,true,10,1,50,0,,EUR,,https://sharpskill.dev/en/jobs/node-nestjs/de
+2026-12-14,node-nestjs,Node.js / NestJS,GB,United Kingdom,8,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,CA,Canada,5,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,ES,Spain,5,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,CL,Chile,4,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,PH,Philippines,4,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,PT,Portugal,4,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,AR,Argentina,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,NL,Netherlands,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,PE,Peru,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,PL,Poland,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,RS,Serbia,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,SK,Slovakia,3,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,ID,Indonesia,2,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,MX,Mexico,2,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,MY,Malaysia,2,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,UY,Uruguay,2,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,AU,Australia,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,BE,Belgium,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,CO,Colombia,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,IT,Italy,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,MA,Morocco,1,,,,false,,,,,,,,
+2026-12-14,node-nestjs,Node.js / NestJS,RO,Romania,1,,,,false,,,,,,,,
+2026-12-14,go,Go,UA,Ukraine,39,,,,true,13,7,56,0,,UAH,,https://sharpskill.dev/en/jobs/go/ua
+2026-12-14,go,Go,FR,France,30,,,,true,20,4,27,23,,EUR,,https://sharpskill.dev/en/jobs/go/fr
+2026-12-14,go,Go,DE,Germany,25,,,,true,20,3,36,0,,EUR,,https://sharpskill.dev/en/jobs/go/de
+2026-12-14,go,Go,US,United States,21,,,,true,15,1,95,24,,USD,,https://sharpskill.dev/en/jobs/go/us
+2026-12-14,go,Go,GB,United Kingdom,18,,,,true,15,5,78,22,,GBP,,https://sharpskill.dev/en/jobs/go/gb
+2026-12-14,go,Go,IN,India,11,,,,true,7,0,64,0,,INR,,https://sharpskill.dev/en/jobs/go/in
+2026-12-14,go,Go,BR,Brazil,7,,,,false,,,,,,,,
+2026-12-14,go,Go,NL,Netherlands,6,,,,false,,,,,,,,
+2026-12-14,go,Go,PL,Poland,6,,,,false,,,,,,,,
+2026-12-14,go,Go,RS,Serbia,6,,,,false,,,,,,,,
+2026-12-14,go,Go,CH,Switzerland,4,,,,false,,,,,,,,
+2026-12-14,go,Go,AE,United Arab Emirates,3,,,,false,,,,,,,,
+2026-12-14,go,Go,ES,Spain,3,,,,false,,,,,,,,
+2026-12-14,go,Go,AR,Argentina,2,,,,false,,,,,,,,
+2026-12-14,go,Go,BG,Bulgaria,2,,,,false,,,,,,,,
+2026-12-14,go,Go,CN,China,2,,,,false,,,,,,,,
+2026-12-14,go,Go,EG,Egypt,2,,,,false,,,,,,,,
+2026-12-14,go,Go,IE,Ireland,2,,,,false,,,,,,,,
+2026-12-14,go,Go,LT,Lithuania,2,,,,false,,,,,,,,
+2026-12-14,go,Go,NG,Nigeria,2,,,,false,,,,,,,,
+2026-12-14,go,Go,PT,Portugal,2,,,,false,,,,,,,,
+2026-12-14,go,Go,RO,Romania,2,,,,false,,,,,,,,
+2026-12-14,go,Go,SG,Singapore,2,,,,false,,,,,,,,
+2026-12-14,go,Go,CL,Chile,1,,,,false,,,,,,,,
+2026-12-14,go,Go,CO,Colombia,1,,,,false,,,,,,,,
+2026-12-14,go,Go,VN,Vietnam,1,,,,false,,,,,,,,
+2026-12-14,go,Go,ZA,South Africa,1,,,,false,,,,,,,,
+2026-12-14,angular,Angular,FR,France,88,89000,49000,98000,true,50,21,1,59,430,EUR,89000,https://sharpskill.dev/en/jobs/angular/fr
+2026-12-14,angular,Angular,BR,Brazil,10,,,,true,10,2,100,0,,BRL,,https://sharpskill.dev/en/jobs/angular/br
+2026-12-14,angular,Angular,UA,Ukraine,10,,,,true,1,0,40,0,,UAH,,https://sharpskill.dev/en/jobs/angular/ua
+2026-12-14,angular,Angular,DE,Germany,9,,,,false,,,,,,,,
+2026-12-14,angular,Angular,ES,Spain,9,,,,false,,,,,,,,
+2026-12-14,angular,Angular,GB,United Kingdom,7,,,,false,,,,,,,,
+2026-12-14,angular,Angular,IN,India,6,,,,false,,,,,,,,
+2026-12-14,angular,Angular,PT,Portugal,6,,,,false,,,,,,,,
+2026-12-14,angular,Angular,CH,Switzerland,5,,,,false,,,,,,,,
+2026-12-14,angular,Angular,CL,Chile,5,,,,false,,,,,,,,
+2026-12-14,angular,Angular,MX,Mexico,4,,,,false,,,,,,,,
+2026-12-14,angular,Angular,NL,Netherlands,4,,,,false,,,,,,,,
+2026-12-14,angular,Angular,RO,Romania,4,,,,false,,,,,,,,
+2026-12-14,angular,Angular,US,United States,3,,,,false,,,,,,,,
+2026-12-14,angular,Angular,CO,Colombia,2,,,,false,,,,,,,,
+2026-12-14,angular,Angular,TN,Tunisia,2,,,,false,,,,,,,,
+2026-12-14,angular,Angular,VN,Vietnam,2,,,,false,,,,,,,,
+2026-12-14,angular,Angular,BG,Bulgaria,1,,,,false,,,,,,,,
+2026-12-14,angular,Angular,IE,Ireland,1,,,,false,,,,,,,,
+2026-12-14,angular,Angular,IL,Israel,1,,,,false,,,,,,,,
+2026-12-14,angular,Angular,PK,Pakistan,1,,,,false,,,,,,,,
+2026-12-14,angular,Angular,ZA,South Africa,1,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,US,United States,31,159000,131000,168000,true,27,5,94,48,,USD,172000,https://sharpskill.dev/en/jobs/ruby-on-rails/us
+2026-12-14,ruby-on-rails,Ruby on Rails,GB,United Kingdom,19,,,,true,7,6,37,0,,GBP,,https://sharpskill.dev/en/jobs/ruby-on-rails/gb
+2026-12-14,ruby-on-rails,Ruby on Rails,IN,India,10,,,,true,6,1,50,0,,INR,,https://sharpskill.dev/en/jobs/ruby-on-rails/in
+2026-12-14,ruby-on-rails,Ruby on Rails,UA,Ukraine,7,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,FR,France,6,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,DE,Germany,5,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,VN,Vietnam,5,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,NL,Netherlands,4,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,BR,Brazil,3,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,CA,Canada,3,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,SA,Saudi Arabia,3,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,CH,Switzerland,2,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,CL,Chile,2,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,ES,Spain,2,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,IE,Ireland,2,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,PT,Portugal,2,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,BG,Bulgaria,1,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,IT,Italy,1,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,PK,Pakistan,1,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,RO,Romania,1,,,,false,,,,,,,,
+2026-12-14,ruby-on-rails,Ruby on Rails,RS,Serbia,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,UA,Ukraine,24,,,,true,3,2,42,4,,UAH,,https://sharpskill.dev/en/jobs/react-native/ua
+2026-12-14,react-native,React Native,US,United States,16,150000,104000,187000,true,15,5,94,63,,USD,162000,https://sharpskill.dev/en/jobs/react-native/us
+2026-12-14,react-native,React Native,IN,India,9,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,DE,Germany,7,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,GB,United Kingdom,7,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,MX,Mexico,6,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,PH,Philippines,4,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,FR,France,3,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,ZA,South Africa,3,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,CA,Canada,2,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,ES,Spain,2,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,HK,Hong Kong SAR China,2,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,PL,Poland,2,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,PT,Portugal,2,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,BR,Brazil,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,CL,Chile,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,CO,Colombia,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,KR,South Korea,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,NG,Nigeria,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,NL,Netherlands,1,,,,false,,,,,,,,
+2026-12-14,react-native,React Native,RS,Serbia,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,UA,Ukraine,28,,,,true,9,3,54,4,,UAH,,https://sharpskill.dev/en/jobs/laravel/ua
+2026-12-14,laravel,Laravel,FR,France,6,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,BR,Brazil,5,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,US,United States,5,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,ZA,South Africa,4,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,BG,Bulgaria,3,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,DE,Germany,3,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,MX,Mexico,3,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,AE,United Arab Emirates,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,CA,Canada,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,CH,Switzerland,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,ES,Spain,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,NL,Netherlands,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,PT,Portugal,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,RO,Romania,2,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,AR,Argentina,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,AU,Australia,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,BE,Belgium,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,CL,Chile,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,FI,Finland,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,GB,United Kingdom,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,GR,Greece,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,HR,Croatia,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,IE,Ireland,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,IL,Israel,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,IN,India,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,IT,Italy,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,PK,Pakistan,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,PL,Poland,1,,,,false,,,,,,,,
+2026-12-14,laravel,Laravel,SE,Sweden,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,US,United States,22,,,,true,16,2,73,18,,USD,,https://sharpskill.dev/en/jobs/rust/us
+2026-12-14,rust,Rust,UA,Ukraine,13,,,,true,5,2,46,0,,UAH,,https://sharpskill.dev/en/jobs/rust/ua
+2026-12-14,rust,Rust,DE,Germany,12,,,,true,9,6,33,8,,EUR,,https://sharpskill.dev/en/jobs/rust/de
+2026-12-14,rust,Rust,FR,France,7,,,,false,,,,,,,,
+2026-12-14,rust,Rust,GB,United Kingdom,6,,,,false,,,,,,,,
+2026-12-14,rust,Rust,IN,India,4,,,,false,,,,,,,,
+2026-12-14,rust,Rust,CH,Switzerland,2,,,,false,,,,,,,,
+2026-12-14,rust,Rust,IL,Israel,2,,,,false,,,,,,,,
+2026-12-14,rust,Rust,NL,Netherlands,2,,,,false,,,,,,,,
+2026-12-14,rust,Rust,TR,Türkiye,2,,,,false,,,,,,,,
+2026-12-14,rust,Rust,VN,Vietnam,2,,,,false,,,,,,,,
+2026-12-14,rust,Rust,BR,Brazil,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,CA,Canada,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,EG,Egypt,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,GR,Greece,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,HK,Hong Kong SAR China,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,KR,South Korea,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,PK,Pakistan,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,PL,Poland,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,PT,Portugal,1,,,,false,,,,,,,,
+2026-12-14,rust,Rust,SE,Sweden,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,FR,France,30,86000,46000,98000,true,22,11,7,67,425,EUR,86000,https://sharpskill.dev/en/jobs/vue-nuxt/fr
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,UA,Ukraine,14,,,,true,3,3,50,0,,UAH,,https://sharpskill.dev/en/jobs/vue-nuxt/ua
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,BR,Brazil,5,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,DE,Germany,4,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,NL,Netherlands,4,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,US,United States,4,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,CO,Colombia,2,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,EG,Egypt,2,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,ES,Spain,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,GB,United Kingdom,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,HR,Croatia,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,IN,India,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,JP,Japan,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,MX,Mexico,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,SN,Senegal,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,UY,Uruguay,1,,,,false,,,,,,,,
+2026-12-14,vue-nuxt,Vue.js / Nuxt.js,VN,Vietnam,1,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,FR,France,28,96000,69000,107000,true,24,6,4,54,465,EUR,96000,https://sharpskill.dev/en/jobs/symfony/fr
+2026-12-14,symfony,Symfony,UA,Ukraine,18,,,,true,5,2,28,0,,UAH,,https://sharpskill.dev/en/jobs/symfony/ua
+2026-12-14,symfony,Symfony,GB,United Kingdom,4,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,IN,India,4,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,US,United States,3,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,BG,Bulgaria,2,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,DE,Germany,2,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,ES,Spain,2,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,AE,United Arab Emirates,1,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,CN,China,1,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,MC,Monaco,1,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,NL,Netherlands,1,,,,false,,,,,,,,
+2026-12-14,symfony,Symfony,PT,Portugal,1,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,UA,Ukraine,19,,,,true,5,2,53,5,,UAH,,https://sharpskill.dev/en/jobs/flutter/ua
+2026-12-14,flutter,Flutter,FR,France,6,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,IN,India,4,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,PH,Philippines,2,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,CO,Colombia,1,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,NL,Netherlands,1,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,PT,Portugal,1,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,US,United States,1,,,,false,,,,,,,,
+2026-12-14,flutter,Flutter,UY,Uruguay,1,,,,false,,,,,,,,
